@@ -1,0 +1,3 @@
+*.sql linguist-detectable=true linguist-language=SQL
+docs/** linguist-documentation
+seeds/** linguist-vendored
