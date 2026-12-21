@@ -1,0 +1,94 @@
+version: 2
+
+models:
+  - name: dim_accounts
+    description: >
+      One row per company across CRM (HubSpot), billing (Stripe) and product. The single place to answer
+      "who is this account, what do they pay, and are they using the product". Figures are as of var('as_of_date').
+    columns:
+      - name: company_id
+        data_tests: [unique, not_null]
+      - name: lifecycle_stage
+        description: customer (paying now), churned (paid before), opportunity (open deal), lost, lead.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["customer", "churned", "opportunity", "lost", "lead"]
+      - name: current_mrr_eur
+        description: MRR in the as-of month, net of discounts.
+        data_tests:
+          - expression_is_true:
+              arguments:
+                expression: "current_mrr_eur >= 0"
+      - name: stripe_customer_id
+        data_tests:
+          - unique
+          - not_null:
+              config:
+                where: "lifecycle_stage in ('customer', 'churned')"
+
+  - name: fct_deals
+    description: One row per deal with how far it got in the pipeline, its outcome and sales cycle length.
+    columns:
+      - name: deal_id
+        data_tests: [unique, not_null]
+      - name: sales_cycle_days
+        data_tests:
+          - expression_is_true:
+              arguments:
+                expression: "sales_cycle_days >= 0"
+              config:
+                where: "deal_status <> 'open'"
+
+  - name: fct_mrr
+    description: One row per customer and month from the first payment on (months after churn with no MRR are left out).
+    columns:
+      - name: customer_month_id
+        data_tests: [unique, not_null]
+      - name: company_id
+        data_tests: [not_null]
+      - name: mrr_movement
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["new", "expansion", "contraction", "churn", "reactivation", "retained"]
+
+  - name: metrics_mrr_monthly
+    description: Monthly SaaS metrics. Starting MRR + all movements = ending MRR (enforced by a test).
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
+      - name: net_revenue_retention_12m
+        description: MRR today from customers who paid 12 months ago, divided by what they paid then. Null in the first 12 months.
+      - name: gross_revenue_retention_12m
+        description: Same as NRR but expansion is capped, so it can never exceed 100%.
+        data_tests:
+          - expression_is_true:
+              arguments:
+                expression: "gross_revenue_retention_12m <= 1"
+              config:
+                where: "gross_revenue_retention_12m is not null"
+
+  - name: fct_cohort_retention
+    description: Logo and revenue retention per first-paid-month cohort and month since first payment.
+    data_tests:
+      - unique_combination_of_columns:
+          arguments:
+            combination_of_columns: ["cohort_month", "months_since_first_payment"]
+    columns:
+      - name: logo_retention
+        data_tests:
+          - expression_is_true:
+              arguments:
+                expression: "logo_retention between 0 and 1"
+
+  - name: fct_account_health
+    description: Paying customers scored by change in product usage. Used to pick which accounts customer success calls first.
+    columns:
+      - name: company_id
+        data_tests: [unique, not_null]
+      - name: health_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["at_risk", "watch", "healthy"]

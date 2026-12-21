@@ -1,0 +1,1001 @@
+id,name,domain,industry,country,numberofemployees,createdate
+1,Nexcrest Digital,nexcrest.com,Staffing,AE,162,2025-07-15 15:48:49
+2,Pexpath Digital,pexpath.eu,Software,AE,20,2025-11-16 08:38:39
+3,Orbyard Systems,orbyard.com, SaaS ,DE,41,2025-11-27 12:49:28
+4,Zenleaf Solutions,zenleaf.eu,Software,NL,12,2026-03-13 18:49:13
+5,Trashift GmbH,trashift.eu,professional services,AT,30,2025-03-15 12:28:24
+6,Ovacore Labs,ovacore.com,eCommerce,AT,7,2025-11-18 16:25:58
+7,Rhorise GmbH,rhorise.com,Consulting,NL,14,2026-01-06 12:55:08
+8,Droridge GmbH,droridge.com,professional services,NL,54,2026-01-26 09:23:19
+9,Nordstone AG,nordstone.com,Ecommerce,DE,39,2026-08-26 17:38:41
+10,Liobeam AG,liobeam.eu,recruiting,DE,25,2025-12-13 16:56:24
+11,Dalbeam Systems,dalbeam.com,Fintech,AE,103,2026-09-22 12:28:57
+12,Quawave Group,quawave.de,saas,NL,93,2026-08-08 09:59:21
+13,Zenport Group,zenport.eu,Consulting,AT,77,2026-04-22 18:35:02
+14,Liomark Partners,liomark.de,eCommerce,FR,31,2025-08-11 08:23:59
+15,Mosfield Digital,mosfield.io,Staffing,FR,11,2025-11-21 08:28:32
+16,Orblink Digital,orblink.de,Consulting,DE,18,2025-10-03 10:10:11
+17,Elipoint AG,elipoint.de,professional services,DE,40,2026-02-19 18:12:23
+18,Junharbor Solutions,junharbor.com,Software,CH,48,2025-07-20 16:16:51
+19,Cornest AG,cornest.eu,eCommerce,AE,51,2025-11-16 18:53:52
+20,Casforge Labs,casforge.eu,Recruitment,NL,53,2026-08-29 10:32:15
+21,Stoscale Group,stoscale.io,Staffing,NL,21,2026-01-14 16:07:53
+22,Stoglow Digital,stoglow.eu,SaaS,AT,10,2026-05-07 08:26:03
+23,Lioforge GmbH,lioforge.com,eCommerce,FR,17,2025-04-14 10:59:00
+24,Tenloop Group,tenloop.io,fintech ,DE,111,2025-09-06 11:08:35
+25,Rhofield Systems,rhofield.eu,Fintech,DE,88,2025-06-09 11:49:08
+26,Pexpeak Solutions,pexpeak.io,Fintech,DE,3,2026-07-05 18:43:24
+27,Fenforge GmbH,fenforge.io,recruiting,NL,147,2026-07-02 08:43:32
+28,Wenstack GmbH,wenstack.de,FinTech,DE,26,2026-04-05 16:59:47
+29,Mosscale Partners,mosscale.de,Recruitment,AT,112,2025-09-14 14:26:20
+30,Isostack Systems,isostack.eu,FinTech,FR,19,2026-06-09 16:02:56
+31,Vexpoint Systems,vexpoint.com,Consulting,DE,164,2026-07-17 18:25:54
+32,Elistone Solutions,elistone.com,Professional Services,NL,21,2026-09-13 13:12:45
+33,Stoframe AG,stoframe.de,professional services,AT,55,2026-09-14 08:33:58
+34,Corstack Solutions,corstack.de,professional services,FR,23,2026-03-26 12:58:23
+35,Plascale GmbH,plascale.io,saas,DE,26,2026-09-24 08:07:14
+36,Riogate Digital,riogate.io,Consulting,FR,143,2026-10-12 18:50:21
+37,Trascale Partners,trascale.de,professional services,NL,21,2026-05-02 08:08:41
+38,Elihive Digital,elihive.de,E-commerce,NL,98,2026-08-15 09:59:05
+39,Kinstone Systems,kinstone.de,Staffing,DE,80,2026-08-27 16:39:05
+40,Hedflow Digital,hedflow.eu,professional services,DE,22,2026-08-09 14:22:34
+41,Vexstack AG,vexstack.de,Ecommerce,DE,47,2026-08-19 18:43:30
+42,Nexhub Labs,nexhub.eu,Staffing,DE,12,2026-05-23 11:12:48
+43,Falhub GmbH,falhub.com,Ecommerce,AE,9,2026-03-26 12:07:40
+44,Orbfield Partners,orbfield.eu,Professional Services,DE,26,2025-04-03 15:56:14
+45,Droforge Group,droforge.de,Professional Services,AT,123,2026-05-15 14:18:54
+46,Kalhive AG,kalhive.eu,recruiting,GB,137,2026-06-18 09:15:16
+47,Orbbase Systems,orbbase.io, SaaS ,AE,12,2026-01-28 12:54:06
+48,Velshift Partners,velshift.com,saas,DE,52,2026-06-30 13:37:10
+49,Kinport Solutions,kinport.de,fintech ,FR,53,2025-11-22 18:22:26
+50,Droshift Labs,droshift.de,E-commerce,NL,22,2026-02-13 18:26:42
+51,Halbase GmbH,halbase.de,E-commerce,DE,115,2025-11-07 17:00:39
+52,Ovaflow AG,ovaflow.com,Recruitment,NL,31,2026-06-24 13:18:45
+53,Elivale Labs,elivale.com,SaaS,AE,41,2025-02-25 08:11:41
+54,Pexbase Partners,pexbase.eu,E-commerce,GB,59,2025-09-21 11:04:56
+55,Rhocore Digital,rhocore.com,Ecommerce,DE,15,2025-03-17 16:36:27
+56,Talline Group,talline.eu,Fintech,GB,8,2025-10-20 08:55:52
+57,Mosstone Solutions,mosstone.com,Consulting,GB,42,2025-12-07 10:05:00
+58,Dalgrid AG,dalgrid.com,Staffing,FR,72,2026-04-24 15:06:19
+59,Corforge Digital,corforge.de, SaaS ,DE,77,2025-07-12 11:04:42
+60,Nexshift Labs,nexshift.com,professional services,DE,55,2025-03-08 11:13:04
+61,Nexlane Partners,nexlane.de,SaaS,AE,26,2026-08-21 10:01:01
+62,Zenpeak Digital,zenpeak.io,fintech ,AT,62,2026-04-14 11:10:45
+63,Kinhub Labs,kinhub.io,SaaS,DE,88,2025-02-17 18:42:20
+64,Casline AG,casline.com,Professional Services,FR,15,2026-04-16 18:21:36
+65,Dalshift AG,dalshift.io,eCommerce,GB,9,2025-03-04 09:41:10
+66,Haldock Solutions,haldock.de,FinTech,DE,57,2026-05-10 11:07:03
+67,Falscale Partners,falscale.com,saas,DE,7,2026-05-01 17:39:04
+68,Hedloop Group,hedloop.com, SaaS ,CH,7,2026-07-03 16:04:55
+69,Lumyard GmbH,lumyard.de,Fintech,FR,9,2026-06-24 17:10:20
+70,Lummark Partners,lummark.de,FinTech,GB,27,2026-06-27 17:09:40
+71,Casstack Digital,casstack.de,Fintech,FR,15,2026-06-02 08:23:53
+72,Marspring GmbH,marspring.eu,Ecommerce,FR,8,2026-02-07 11:30:28
+73,Solpoint GmbH,solpoint.eu,Fintech,DE,19,2026-04-19 16:31:14
+74,Tallink AG,tallink.com,FinTech,CH,48,2026-03-14 10:56:54
+75,Stocrest Partners,stocrest.de,E-commerce,FR,63,2025-06-14 10:03:49
+76,Nordgrid AG,nordgrid.io,eCommerce,AT,27,2025-10-18 11:18:32
+77,Tenbase GmbH,tenbase.io,eCommerce,CH,71,2025-12-12 13:52:27
+78,Vexbase Partners,vexbase.io,recruiting,DE,491,2025-02-24 11:26:53
+79,Orbleaf Systems,orbleaf.io,Recruitment,DE,57,2025-08-02 11:02:14
+80,Corpath Solutions,corpath.eu,saas,AT,41,2025-07-02 12:33:28
+81,Arclink AG,arclink.io,saas,NL,17,2026-05-10 10:32:51
+82,Tramark Systems,tramark.io,Software,FR,78,2026-07-12 09:45:31
+83,Corport Group,corport.de, SaaS ,AT,66,2026-02-20 15:11:45
+84,Quabloom Digital,quabloom.com,Consulting,CH,5,2025-12-02 18:56:54
+85,Bexpoint Group,bexpoint.io,SaaS,DE,11,2025-11-11 09:44:19
+86,Solhive Group,solhive.eu,eCommerce,CH,3,2025-05-01 09:06:41
+87,Vexshift Labs,vexshift.eu,professional services,AT,19,2026-10-11 18:18:15
+88,Graharbor Systems,graharbor.com,Fintech,FR,27,2026-03-04 09:55:05
+89,Falcrest Systems,falcrest.io,Professional Services,AT,115,2025-11-11 14:01:55
+90,Tenharbor Systems,tenharbor.de,E-commerce,CH,75,2026-07-08 15:26:54
+91,Fenscale Labs,fenscale.eu,Ecommerce,DE,48,2026-09-29 13:57:49
+92,Rhobridge Digital,rhobridge.io,professional services,DE,75,2026-04-22 18:19:03
+93,Riodock GmbH,riodock.eu,eCommerce,CH,103,2025-12-15 13:45:37
+94,Trapath Digital,trapath.io,Fintech,NL,31,2026-08-06 14:02:52
+95,Velhive Digital,velhive.com,eCommerce,GB,7,2025-12-06 15:22:06
+96,Zenloop Solutions,zenloop.eu,E-commerce,GB,145,2026-09-24 09:38:23
+97,Stoline Digital,stoline.com,Recruitment,FR,154,2026-07-06 08:44:37
+98,Rhostone AG,rhostone.io,E-commerce,FR,21,2026-09-15 08:41:29
+99,Drodock Digital,drodock.eu,fintech ,AT,92,2025-09-21 13:58:39
+100,Junstack AG,junstack.de,eCommerce,CH,19,2025-06-25 13:58:51
+101,Stostack Group,stostack.io,professional services,DE,12,2025-12-21 09:46:25
+102,Arcline Systems,arcline.io,Software,DE,15,2026-07-01 14:08:40
+103,Corpoint GmbH,corpoint.de,Fintech,AE,34,2025-07-20 17:10:34
+104,Quastack Solutions,quastack.eu,Ecommerce,DE,97,2026-07-18 11:06:32
+105,Fennest Labs,fennest.io,Recruitment,AT,17,2025-12-04 12:21:30
+106,Marport Labs,marport.eu,professional services,DE,33,2026-10-13 13:05:18
+107,Kalcore Systems,kalcore.io,Fintech,DE,9,2026-07-02 17:08:38
+108,Elilane Partners,elilane.de,fintech ,GB,13,2025-06-03 13:10:02
+109,Nordshift Digital,nordshift.de,Recruitment,GB,53,2026-09-13 08:09:00
+110,Junglow Partners,junglow.io,fintech ,DE,39,2026-07-25 18:57:20
+111,Nordlane Solutions,nordlane.de,Fintech,FR,38,2026-09-06 14:53:59
+112,Halspring GmbH,halspring.io,Consulting,DE,31,2026-01-17 18:40:37
+113,Rhodock Group,rhodock.eu,SaaS,AE,151,2025-07-12 08:28:44
+114,Tenpeak Labs,tenpeak.de,Recruitment,GB,36,2026-01-09 17:18:40
+115,Marlane Solutions,marlane.de,recruiting,NL,63,2026-07-16 12:21:12
+116,Mosnest AG,mosnest.de,Fintech,AE,23,2026-09-19 09:29:09
+117,Casbase Digital,casbase.de,Staffing,FR,52,2026-09-10 09:46:34
+118,Elinest AG,elinest.eu,FinTech,DE,17,2026-09-21 18:18:01
+119,Pexharbor AG,pexharbor.eu,SaaS,AE,348,2026-08-30 13:06:31
+120,Junframe AG,junframe.eu,Ecommerce,AE,25,2025-03-18 15:44:24
+121,Gracrest GmbH,gracrest.de,saas,NL,11,2025-09-25 18:20:56
+122,Corglow AG,corglow.io,recruiting,CH,11,2026-05-25 10:28:34
+123,Quamint Digital,quamint.de,FinTech,FR,107,2025-09-13 11:01:15
+124,Liogate Labs,liogate.com,professional services,FR,36,2026-05-28 17:54:55
+125,Plashift Systems,plashift.io,saas,DE,7,2025-08-26 13:00:07
+126,Casglow Digital,casglow.eu,Professional Services,CH,13,2026-02-21 09:55:04
+127,Eliline Partners,eliline.eu,Fintech,GB,9,2026-08-31 16:05:43
+128,Kalpath Digital,kalpath.com,FinTech,AT,87,2026-01-07 18:56:31
+129,Tennest Digital,tennest.de,Staffing,AE,24,2026-10-06 15:23:47
+130,Nexflow AG,nexflow.eu,FinTech,AE,64,2026-08-20 09:59:40
+131,Trapoint Digital,trapoint.com,SaaS,AT,34,2026-02-13 17:16:39
+132,Liobloom Labs,liobloom.io,Consulting,AT,13,2026-03-11 18:41:42
+133,Arcspring Partners,arcspring.io,saas,AT,48,2026-03-17 15:31:18
+134,Fenbloom Group,fenbloom.de,Ecommerce,DE,17,2026-01-01 17:50:04
+135,Isowave Solutions,isowave.io,Ecommerce,AT,62,2026-03-04 18:35:04
+136,Ovaport Group,ovaport.io,recruiting,DE,9,2025-03-31 11:30:41
+137,Solgrid GmbH,solgrid.de,fintech ,AT,8,2026-03-11 10:43:01
+138,Riobridge Group,riobridge.io,Recruitment,NL,62,2026-07-30 15:24:10
+139,Nordhive AG,nordhive.de,Consulting,DE,36,2026-03-21 17:47:00
+140,Dalworks Group,dalworks.io, SaaS ,AT,94,2026-09-11 10:18:55
+141,Rhoflow GmbH,rhoflow.de,Ecommerce,DE,131,2026-06-17 14:58:02
+142,Tenshift Solutions,tenshift.de,eCommerce,AT,22,2025-11-08 09:57:54
+143,Junridge Labs,junridge.de,recruiting,DE,133,2026-08-27 08:04:24
+144,Rholane Digital,rholane.de,Ecommerce,CH,43,2025-11-25 14:42:57
+145,Juncore Group,juncore.de,E-commerce,FR,89,2026-07-10 14:46:41
+146,Elimint Group,elimint.com,SaaS,GB,10,2026-02-26 18:56:43
+147,Mosbase Solutions,mosbase.eu,professional services,DE,30,2026-03-30 17:59:23
+148,Brihub Labs,brihub.de,fintech ,DE,66,2025-07-07 15:32:44
+149,Halhive Systems,halhive.de,Fintech,DE,58,2025-08-26 13:23:43
+150,Arcpeak Group,arcpeak.de,FinTech,AE,313,2026-06-11 13:18:45
+151,Pexcrest Systems,pexcrest.com,recruiting,GB,26,2025-06-16 15:22:48
+152,Casmark GmbH,casmark.eu,Staffing,DE,21,2025-07-14 13:13:00
+153,Marcrest AG,marcrest.com,Staffing,DE,18,2026-07-28 11:15:01
+154,Fenbase Solutions,fenbase.io,eCommerce,GB,13,2025-10-17 08:48:12
+155,Pexworks Labs,pexworks.de,Software,DE,37,2026-08-12 10:31:25
+156,Stoyard Partners,stoyard.de,Recruitment,DE,23,2026-10-12 17:12:59
+157,Storise Labs,storise.de,recruiting,AT,15,2025-09-04 14:40:34
+158,Halflow GmbH,halflow.eu,Software,CH,22,2026-02-09 12:37:35
+159,Droscale AG,droscale.eu, SaaS ,NL,46,2026-04-06 16:44:01
+160,Arcmint AG,arcmint.de, SaaS ,AE,3,2025-11-30 11:01:21
+161,Graline Group,graline.io,fintech ,AE,4,2025-08-20 08:38:36
+162,Ovaharbor Solutions,ovaharbor.de,E-commerce,DE,19,2026-07-24 12:11:58
+163,Lioyard Digital,lioyard.de,SaaS,AT,71,2025-08-26 14:36:12
+164,Vexfield Group,vexfield.com,Professional Services,GB,15,2025-07-16 18:49:38
+165,Ulmloop GmbH,ulmloop.de,fintech ,DE,37,2026-05-13 13:12:12
+166,Nexframe Systems,nexframe.eu,Recruitment,GB,37,2026-08-05 18:21:13
+167,Mosbeam Systems,mosbeam.com,SaaS,DE,40,2026-08-17 18:08:24
+168,Kinpoint Digital,kinpoint.io,fintech ,DE,34,2026-08-25 14:48:58
+169,Trahive Partners,trahive.eu,eCommerce,AT,43,2025-10-19 12:03:48
+170,Placore Systems,placore.de,Recruitment,DE,30,2026-08-11 12:31:01
+171,Coryard Solutions,coryard.io,Staffing,NL,15,2025-12-12 08:40:26
+172,Junforge Digital,junforge.de,FinTech,DE,17,2026-04-23 08:56:37
+173,Isomint Group,isomint.com,Ecommerce,DE,5,2026-03-10 15:15:11
+174,Velworks AG,velworks.io,professional services,CH,8,2026-08-19 13:44:19
+175,Halvale Solutions,halvale.io,E-commerce,DE,24,2025-07-22 18:00:14
+176,Vexmark Digital,vexmark.de,Recruitment,AT,117,2025-06-10 13:52:46
+177,Nexmark AG,nexmark.eu,recruiting,AT,176,2025-10-29 11:19:27
+178,Velpath AG,velpath.eu,Fintech,DE,6,2025-12-12 08:10:01
+179,Ulmpeak Digital,ulmpeak.com,E-commerce,NL,24,2026-03-28 11:08:38
+180,Rioflow Solutions,rioflow.de,Staffing,AT,4,2026-06-09 13:52:43
+181,Wenlane Digital,wenlane.com,FinTech,CH,57,2025-12-16 09:05:46
+182,Arclane Labs,arclane.eu,Consulting,NL,67,2026-05-10 09:01:05
+183,Halbloom Partners,halbloom.eu,Ecommerce,NL,9,2026-06-06 11:41:54
+184,Wenglow Group,wenglow.com,Ecommerce,DE,168,2026-07-25 11:56:23
+185,Falport Digital,falport.de,Fintech,AE,84,2026-02-27 17:24:50
+186,Grahub Solutions,grahub.com,Professional Services,FR,29,2025-03-23 16:29:40
+187,Caslink AG,caslink.de,FinTech,AE,16,2026-09-30 09:06:25
+188,Riospring Labs,riospring.eu,Recruitment,DE,159,2026-08-02 09:58:35
+189,Vellink GmbH,vellink.de, SaaS ,FR,73,2026-07-13 15:45:11
+190,Ulmridge GmbH,ulmridge.de,Consulting,NL,22,2025-10-31 12:50:47
+191,Falhive Digital,falhive.eu,professional services,GB,9,2026-01-23 10:55:58
+192,Halport Group,halport.eu, SaaS ,DE,36,2026-08-02 18:45:57
+193,Kinbloom Group,kinbloom.eu, SaaS ,DE,11,2026-08-19 15:08:10
+194,Vexworks Solutions,vexworks.eu,SaaS,DE,7,2025-12-24 11:50:38
+195,Brifield Solutions,brifield.io,Recruitment,GB,59,2026-09-21 17:10:30
+196,Rioline GmbH,rioline.com,saas,FR,12,2026-05-03 17:20:33
+197,Gralink Digital,gralink.io,Recruitment,DE,55,2026-01-29 10:34:19
+198,Solcore Partners,solcore.com, SaaS ,FR,7,2026-09-11 16:55:55
+199,Fenlink Group,fenlink.com,Professional Services,AT,4,2026-10-01 15:26:13
+200,Arcscale Labs,arcscale.io,Professional Services,AE,63,2026-07-03 08:23:40
+201,Bexflow Partners,bexflow.com,Ecommerce,CH,50,2025-12-23 08:48:13
+202,Falrise AG,falrise.de,fintech ,FR,34,2026-10-03 11:43:48
+203,Norddock Systems,norddock.io,Professional Services,DE,14,2025-07-25 09:04:40
+204,Ovagate Solutions,ovagate.com,Fintech,DE,16,2025-05-28 10:59:17
+205,Wenloop Solutions,wenloop.eu,Recruitment,CH,15,2026-10-08 12:33:46
+206,Tenline Solutions,tenline.de,recruiting,DE,17,2026-09-05 09:43:01
+207,Falpath Solutions,falpath.eu,recruiting,DE,175,2026-09-19 14:32:19
+208,Arcbloom Systems,arcbloom.eu,Consulting,GB,25,2026-06-12 11:30:13
+209,Talpath AG,talpath.com,Professional Services,GB,34,2026-07-01 12:43:15
+210,Kalpoint AG,kalpoint.com,professional services,DE,3,2025-10-23 14:44:06
+211,Liovale Digital,liovale.com,fintech ,DE,126,2026-05-14 12:35:28
+212,Fenmark Solutions,fenmark.eu, SaaS ,NL,23,2025-09-24 15:46:06
+213,Ulmflow Partners,ulmflow.de,professional services,CH,78,2026-10-06 13:17:12
+214,Corlane GmbH,corlane.de,Staffing,GB,36,2026-03-19 11:58:36
+215,Bexpeak Solutions,bexpeak.io,recruiting,DE,23,2026-03-04 11:13:41
+216,Bexdock Solutions,bexdock.io,Fintech,CH,380,2025-09-05 15:07:37
+217,Hedglow Solutions,hedglow.com,FinTech,DE,61,2026-05-18 08:10:31
+218,Lumhive Labs,lumhive.com,fintech ,DE,13,2026-05-20 09:17:42
+219,Wenyard Systems,wenyard.com,eCommerce,NL,228,2026-04-14 12:23:31
+220,Solleaf Group,solleaf.de,Recruitment,AT,21,2025-02-28 15:20:06
+221,Trabase Group,trabase.com,Recruitment,NL,17,2026-07-08 09:23:08
+222,Vexbeam Labs,vexbeam.eu,SaaS,AT,114,2025-07-23 14:28:01
+223,Velvale Systems,velvale.de,Recruitment,AE,37,2026-05-30 17:36:21
+224,Hedline Labs,hedline.eu,fintech ,FR,29,2026-08-27 14:48:44
+225,Ulmshift Solutions,ulmshift.de,saas,CH,15,2026-06-10 14:10:54
+226,Kindock Partners,kindock.com,fintech ,AE,72,2026-05-25 10:01:30
+227,Ovagrid Systems,ovagrid.de,fintech ,NL,44,2026-01-02 17:45:02
+228,Kalglow Labs,kalglow.eu,Staffing,DE,18,2026-01-02 10:08:18
+229,Fenline Digital,fenline.eu,eCommerce,AE,37,2026-01-13 15:37:56
+230,Corrise Labs,corrise.eu,eCommerce,NL,18,2025-12-08 17:03:10
+231,Dalfield Solutions,dalfield.de,Ecommerce,CH,24,2026-05-27 18:16:14
+232,Vexgrid Group,vexgrid.com, SaaS ,AT,83,2026-05-31 16:21:23
+233,Placrest Systems,placrest.de,Recruitment,CH,17,2026-03-24 15:58:35
+234,Casshift Labs,casshift.de,Fintech,AT,48,2025-12-26 16:48:16
+235,Solflow Systems,solflow.io,recruiting,DE,40,2025-11-01 18:49:28
+236,Velcrest Digital,velcrest.com,Staffing,FR,10,2025-12-21 14:19:37
+237,Elihub Labs,elihub.de,Fintech,DE,12,2025-07-19 09:42:33
+238,Marpeak Digital,marpeak.de,Ecommerce,DE,18,2026-01-26 09:57:44
+239,Traleaf AG,traleaf.eu,saas,FR,28,2026-07-12 08:51:53
+240,Casworks Labs,casworks.eu,E-commerce,CH,33,2025-08-05 12:04:44
+241,Lumrise Labs,lumrise.io,FinTech,DE,37,2026-08-05 17:11:49
+242,Tengate Digital,tengate.io,recruiting,AE,61,2026-06-20 09:49:08
+243,Briwave Labs,briwave.de,Ecommerce,DE,29,2026-08-13 11:00:41
+244,Riorise Partners,riorise.de, SaaS ,GB,40,2026-06-22 14:09:34
+245,Mospoint Solutions,mospoint.eu,Fintech,AE,9,2026-09-29 15:51:08
+246,Stodock AG,stodock.io,Ecommerce,AE,48,2025-12-24 17:36:19
+247,Trabeam Digital,trabeam.eu,Staffing,DE,19,2025-08-23 12:43:18
+248,Vexbridge Solutions,vexbridge.de,Staffing,GB,79,2026-09-24 15:45:07
+249,Tenrise Group,tenrise.io,professional services,AT,36,2025-09-11 08:34:18
+250,Zenspring Labs,zenspring.com,saas,GB,39,2026-07-07 11:43:49
+251,Talshift AG,talshift.eu,E-commerce,GB,52,2025-10-05 13:36:10
+252,Stoshift AG,stoshift.de,eCommerce,DE,23,2026-06-04 08:15:14
+253,Junbloom Group,junbloom.com,E-commerce,AT,37,2026-02-19 10:42:07
+254,Pexridge Solutions,pexridge.eu,eCommerce,NL,11,2026-06-29 08:42:31
+255,Casport Labs,casport.io,Professional Services,GB,38,2025-01-16 11:29:40
+256,Corpeak Partners,corpeak.de, SaaS ,GB,7,2026-09-15 11:04:31
+257,Halfield GmbH,halfield.eu, SaaS ,DE,14,2026-07-13 08:22:08
+258,Orbwave Partners,orbwave.com,E-commerce,DE,25,2026-02-03 09:00:01
+259,Junleaf Partners,junleaf.com,Recruitment,AT,18,2026-10-03 08:08:51
+260,Orbbeam AG,orbbeam.de,SaaS,DE,8,2025-05-22 11:00:53
+261,Lioflow AG,lioflow.eu,Recruitment,DE,19,2026-09-16 10:08:16
+262,Liowave Group,liowave.de,Consulting,CH,30,2026-09-30 13:45:33
+263,Isopeak AG,isopeak.io,Recruitment,DE,55,2026-01-02 11:20:46
+264,Ulmcore GmbH,ulmcore.io,recruiting,GB,23,2025-05-01 09:49:09
+265,Riohive Systems,riohive.de,E-commerce,FR,89,2025-01-12 14:03:30
+266,Velscale Systems,velscale.de,Recruitment,DE,19,2025-11-01 14:25:10
+267,Mosbridge Systems,mosbridge.com,recruiting,DE,7,2026-02-06 11:00:06
+268,Hedlink Solutions,hedlink.io,saas,CH,23,2026-02-16 08:04:40
+269,Orbstone AG,orbstone.com,fintech ,DE,17,2025-10-25 16:42:10
+270,Brigate Systems,brigate.de,Fintech,DE,28,2026-10-14 15:52:17
+271,Falleaf Solutions,falleaf.de,Recruitment,DE,39,2026-08-18 14:05:30
+272,Lumridge AG,lumridge.eu,Recruitment,AE,40,2026-02-12 13:33:59
+273,Ovaloop Group,ovaloop.de,saas,FR,23,2026-05-12 10:38:40
+274,Ovavale Solutions,ovavale.com,Software,AE,20,2026-05-08 10:11:44
+275,Riostack Partners,riostack.de,Ecommerce,CH,73,2026-04-20 11:19:32
+276,Brishift Labs,brishift.io,recruiting,NL,89,2026-01-30 11:00:25
+277,Isoline Labs,isoline.de,recruiting,DE,102,2025-11-11 08:04:40
+278,Vexspring Systems,vexspring.com,Consulting,CH,49,2026-10-13 16:55:51
+279,Tenbridge Systems,tenbridge.eu, SaaS ,AE,6,2026-04-19 17:50:56
+280,Nordridge Labs,nordridge.eu,saas,DE,9,2026-08-07 09:01:59
+281,Elipeak Group,elipeak.io,E-commerce,FR,20,2026-06-14 14:34:20
+282,Fengate Labs,fengate.de,Professional Services,FR,121,2026-01-09 14:59:31
+283,Kaldock Group,kaldock.de,Recruitment,DE,31,2026-06-29 15:19:49
+284,Corgate Group,corgate.io,Staffing,AT,61,2026-07-04 17:25:38
+285,Trayard AG,trayard.io,Staffing,CH,24,2025-03-31 10:23:52
+286,Ulmport Systems,ulmport.eu,Fintech,AE,9,2026-06-29 12:38:02
+287,Jungate Labs,jungate.io,Recruitment,NL,39,2026-05-10 14:46:02
+288,Ovalane Group,ovalane.com,Consulting,DE,20,2025-07-07 17:26:00
+289,Drobase Labs,drobase.com,Software,DE,36,2026-10-03 16:48:00
+290,Junshift Labs,junshift.com,eCommerce,AE,14,2025-06-02 13:10:15
+291,Lumwave Systems,lumwave.io,Fintech,NL,24,2026-07-25 13:32:41
+292,Lumpath Labs,lumpath.io,Staffing,AE,34,2026-06-19 08:11:25
+293,Pexdock Partners,pexdock.de,Professional Services,CH,25,2026-02-22 17:18:05
+294,Arcstack GmbH,arcstack.com,professional services,GB,10,2026-02-14 13:38:31
+295,Rhopoint Partners,rhopoint.io,saas,NL,14,2026-04-12 14:44:17
+296,Grahive AG,grahive.io,Software,DE,16,2025-11-28 08:25:53
+297,Lumdock Solutions,lumdock.eu,E-commerce,AT,51,2025-02-18 18:33:25
+298,Eliport Partners,eliport.io,saas,DE,71,2026-05-13 17:06:02
+299,Solridge GmbH,solridge.com,Consulting,CH,21,2026-05-18 09:56:21
+300,Ovamark Labs,ovamark.de,Software,DE,9,2025-10-07 17:21:06
+301,Kalforge Partners,kalforge.com,recruiting,AE,57,2025-11-20 14:53:28
+302,Halworks AG,halworks.de,Fintech,NL,3,2025-05-21 17:16:30
+303,Drobloom Digital,drobloom.eu,Staffing,AT,20,2026-06-15 15:53:06
+304,Wenleaf GmbH,wenleaf.de,professional services,CH,43,2026-04-29 18:49:41
+305,Qualane GmbH,qualane.io,Ecommerce,NL,80,2026-04-17 11:05:14
+306,Vexloop Partners,vexloop.com,fintech ,DE,36,2026-05-02 18:21:30
+307,Arcloop Solutions,arcloop.io,FinTech,CH,25,2025-12-04 11:32:34
+308,Grabloom Labs,grabloom.com,Professional Services,AT,14,2025-08-25 18:02:12
+309,Quaframe Partners,quaframe.io,Staffing,FR,3,2025-06-15 12:36:08
+310,Graport Group,graport.io,SaaS,GB,42,2026-06-19 09:04:37
+311,Vexline Partners,vexline.com,Professional Services,NL,42,2026-01-28 11:05:15
+312,Dropath GmbH,dropath.de,Professional Services,DE,99,2026-02-09 16:18:11
+313,Halframe GmbH,halframe.io, SaaS ,NL,9,2025-12-23 13:57:26
+314,Fendock Solutions,fendock.de,fintech ,AT,3,2025-09-07 10:50:50
+315,Rioshift Group,rioshift.com,Consulting,DE,23,2025-06-16 15:12:55
+316,Qualine Digital,qualine.eu,E-commerce,DE,27,2025-10-03 16:55:57
+317,Isobloom Partners,isobloom.com,Consulting,DE,11,2025-04-30 14:50:48
+318,Brileaf Digital,brileaf.com,Ecommerce,NL,77,2026-01-12 11:48:07
+319,Kalmint Systems,kalmint.com,Software,AE,44,2025-08-10 16:49:49
+320,Quarise Systems,quarise.com,SaaS,NL,9,2025-12-05 14:21:07
+321,Isostone Digital,isostone.eu,Ecommerce,CH,19,2025-04-30 09:44:30
+322,Vexrise AG,vexrise.io, SaaS ,AE,67,2025-07-04 15:52:37
+323,Bexscale AG,bexscale.com,Recruitment,FR,4,2025-06-29 09:23:53
+324,Kingate Solutions,kingate.eu,Consulting,DE,71,2025-11-16 15:03:38
+325,Stolink Solutions,stolink.com,fintech ,DE,16,2026-04-14 15:48:52
+326,Talgrid Solutions,talgrid.de,Recruitment,DE,13,2026-06-30 17:11:20
+327,Kalvale Group,kalvale.com,Ecommerce,NL,46,2025-12-01 08:15:32
+328,Nexyard Systems,nexyard.eu,Recruitment,DE,275,2026-07-12 11:26:06
+329,Grapeak GmbH,grapeak.de, SaaS ,NL,23,2025-04-02 18:12:58
+330,Sollane GmbH,sollane.io,recruiting,AT,14,2025-12-05 10:04:41
+331,Lumlane Labs,lumlane.com,eCommerce,DE,16,2026-02-11 13:54:26
+332,Velbloom Group,velbloom.de,Ecommerce,DE,48,2026-09-02 15:18:12
+333,Solfield Digital,solfield.eu,fintech ,DE,169,2026-06-15 11:03:06
+334,Orbridge AG,orbridge.com,Staffing,NL,19,2025-05-30 16:11:17
+335,Kalspring Partners,kalspring.io,Ecommerce,NL,18,2026-04-28 09:07:27
+336,Plaforge Labs,plaforge.io,E-commerce,DE,66,2026-06-07 14:40:27
+337,Corloop AG,corloop.com,recruiting,DE,12,2026-06-30 16:03:35
+338,Pexglow Systems,pexglow.eu,Staffing,AE,8,2026-09-14 14:04:48
+339,Rhoshift Labs,rhoshift.com,Recruitment,AE,80,2026-01-11 12:16:15
+340,Riocrest Group,riocrest.io,FinTech,DE,47,2026-08-11 17:20:02
+341,Nexfield Labs,nexfield.eu,recruiting,FR,15,2026-02-04 12:21:16
+342,Orbglow Partners,orbglow.eu,saas,FR,63,2026-05-28 12:52:43
+343,Travale Labs,travale.com,FinTech,NL,16,2025-10-24 16:21:22
+344,Arcgate GmbH,arcgate.de,SaaS,AT,33,2026-06-21 13:35:25
+345,Marpoint Solutions,marpoint.com,eCommerce,AE,20,2026-08-06 17:30:42
+346,Riobloom Digital,riobloom.io,SaaS,AT,87,2026-04-24 14:05:48
+347,Liostack Group,liostack.com,professional services,GB,10,2026-10-02 08:20:28
+348,Droyard Partners,droyard.de,SaaS,AT,40,2026-06-24 11:56:54
+349,Fenfield Partners,fenfield.com,Professional Services,DE,12,2025-06-12 09:55:48
+350,Orbstack Labs,orbstack.com,professional services,FR,72,2025-10-06 18:37:16
+351,Stomark Labs,stomark.io,Staffing,DE,29,2026-06-25 15:47:58
+352,Dalbridge Systems,dalbridge.com, SaaS ,NL,59,2026-02-26 15:10:05
+353,Isobeam Solutions,isobeam.com,saas,NL,149,2026-09-27 10:06:01
+354,Dalspring GmbH,dalspring.com,E-commerce,GB,14,2025-08-21 08:22:55
+355,Falpeak AG,falpeak.eu,recruiting,DE,59,2026-06-01 12:06:31
+356,Bexspring Systems,bexspring.com,Professional Services,DE,42,2025-07-30 09:14:07
+357,Kinharbor GmbH,kinharbor.de,E-commerce,AT,21,2025-07-18 12:25:05
+358,Kalfield Partners,kalfield.io,Ecommerce,AE,82,2025-10-22 10:01:27
+359,Talyard Labs,talyard.com,Software,DE,31,2026-07-23 13:58:23
+360,Orbdock Digital,orbdock.io,FinTech,GB,6,2025-07-20 13:51:42
+361,Isopoint Partners,isopoint.de,professional services,GB,56,2026-05-24 09:26:21
+362,Gravale Group,gravale.com,eCommerce,DE,125,2025-10-31 11:19:27
+363,Tenglow AG,tenglow.com,saas,GB,25,2026-07-07 10:21:07
+364,Drogrid Systems,drogrid.io,Recruitment,NL,12,2026-01-22 09:21:27
+365,Halcore Digital,halcore.de, SaaS ,CH,8,2026-08-20 14:14:57
+366,Solwave GmbH,solwave.com,professional services,GB,32,2026-01-15 10:57:28
+367,Kinridge Digital,kinridge.eu,Professional Services,AT,4,2026-04-13 16:12:49
+368,Ovapath Partners,ovapath.io,Recruitment,DE,94,2026-01-06 12:43:13
+369,Rioleaf AG,rioleaf.com,eCommerce,GB,30,2026-06-01 13:57:49
+370,Solbeam Partners,solbeam.com,Recruitment,GB,32,2026-06-17 16:27:26
+371,Tenforge Group,tenforge.com,Ecommerce,DE,107,2026-10-07 08:25:29
+372,Pexshift GmbH,pexshift.com,Staffing,FR,8,2026-09-07 13:20:08
+373,Isoworks Solutions,isoworks.eu,Software,AT,44,2026-01-09 13:06:09
+374,Plastone AG,plastone.eu,Staffing,NL,22,2026-01-08 09:58:54
+375,Dalcrest Partners,dalcrest.eu,E-commerce,NL,11,2026-06-14 10:08:15
+376,Nordcore Systems,nordcore.de,Consulting,GB,9,2025-08-16 17:45:37
+377,Nexvale Systems,nexvale.de,Staffing,AE,27,2025-01-16 15:15:16
+378,Solshift Solutions,solshift.de,fintech ,DE,54,2026-08-23 13:24:28
+379,Bexworks Group,bexworks.eu,eCommerce,AE,18,2026-09-26 08:39:57
+380,Liogrid Labs,liogrid.eu,Professional Services,NL,6,2026-04-08 16:30:58
+381,Drobeam Solutions,drobeam.de,E-commerce,DE,34,2026-07-20 09:45:39
+382,Falglow Solutions,falglow.io,FinTech,DE,13,2026-02-12 16:02:15
+383,Rhocrest Partners,rhocrest.com, SaaS ,FR,9,2025-10-27 17:29:02
+384,Casloop Digital,casloop.de,recruiting,NL,76,2026-10-04 10:30:00
+385,Plalink Systems,plalink.io,recruiting,DE,49,2026-08-24 10:05:32
+386,Orbgate Partners,orbgate.eu,fintech ,CH,198,2026-04-02 09:32:19
+387,Talvale Labs,talvale.eu,FinTech,AT,72,2026-08-09 18:27:53
+388,Quashift Digital,quashift.io,fintech ,AE,524,2026-01-02 08:07:25
+389,Velport Digital,velport.de,Ecommerce,GB,38,2026-06-07 13:17:27
+390,Nexwave Systems,nexwave.com,Software,DE,315,2026-06-02 08:52:53
+391,Ulmhive Group,ulmhive.de,fintech ,DE,73,2026-01-19 11:17:15
+392,Plaframe AG,plaframe.io,SaaS,FR,16,2026-02-08 08:26:43
+393,Stogate Partners,stogate.eu,eCommerce,GB,15,2025-04-11 10:27:42
+394,Plahive AG,plahive.eu,E-commerce,CH,30,2026-02-14 10:39:34
+395,Ovalink Solutions,ovalink.com,Staffing,DE,36,2026-08-15 11:12:09
+396,Traharbor Digital,traharbor.de,Consulting,AE,23,2025-07-24 12:29:04
+397,Velloop Group,velloop.io,E-commerce,DE,3,2026-08-16 15:05:11
+398,Talport Solutions,talport.com,eCommerce,NL,30,2026-01-26 14:16:00
+399,Isohub Partners,isohub.de,eCommerce,DE,20,2026-05-19 10:35:09
+400,Dalstack GmbH,dalstack.io, SaaS ,NL,8,2025-10-17 11:04:54
+401,Isoscale Group,isoscale.io,SaaS,GB,13,2025-07-19 16:08:12
+402,Mosridge Group,mosridge.de,Consulting,AT,43,2025-08-04 11:28:51
+403,Talmark Group,talmark.io,SaaS,DE,20,2026-04-15 08:52:33
+404,Eliforge Digital,eliforge.eu,FinTech,GB,175,2025-02-03 18:08:40
+405,Droharbor GmbH,droharbor.com,fintech ,AE,91,2025-03-17 08:25:10
+406,Traloop AG,traloop.com,E-commerce,AE,21,2026-06-25 16:06:07
+407,Brigrid Partners,brigrid.io,Ecommerce,DE,40,2025-09-27 14:30:52
+408,Casbridge Solutions,casbridge.eu,FinTech,GB,24,2025-01-23 13:03:52
+409,Marbridge Digital,marbridge.io,Professional Services,NL,25,2025-07-03 13:39:59
+410,Plafield Partners,plafield.com,Fintech,DE,5,2026-09-26 13:07:44
+411,Lumloop Group,lumloop.de,Ecommerce,DE,26,2026-08-16 09:36:54
+412,Arcport GmbH,arcport.eu,Ecommerce,NL,7,2025-05-19 11:40:58
+413,Ovaline Labs,ovaline.de,Ecommerce,AT,108,2026-09-04 10:13:40
+414,Orbhub AG,orbhub.de, SaaS ,FR,53,2026-04-05 12:49:54
+415,Ovastack Solutions,ovastack.de,saas,DE,72,2025-10-15 08:54:08
+416,Plapoint Partners,plapoint.io,fintech ,DE,4,2026-07-31 13:26:31
+417,Wenridge Systems,wenridge.io,SaaS,AE,29,2026-04-25 11:53:14
+418,Archarbor Systems,archarbor.eu, SaaS ,DE,19,2025-09-02 16:49:03
+419,Zenyard AG,zenyard.com,E-commerce,DE,11,2026-06-16 16:07:24
+420,Marrise Partners,marrise.com,saas,DE,25,2026-01-11 09:06:27
+421,Lumstone Labs,lumstone.com,SaaS,AT,37,2025-09-02 10:52:27
+422,Corvale Digital,corvale.com,eCommerce,CH,17,2026-09-29 09:15:20
+423,Ovascale Solutions,ovascale.eu,E-commerce,CH,153,2026-03-02 10:56:17
+424,Gradock Partners,gradock.eu,Software,FR,93,2025-08-11 16:15:18
+425,Nexpath AG,nexpath.io,saas,DE,75,2026-06-20 17:11:55
+426,Gramark Group,gramark.eu, SaaS ,CH,60,2026-07-08 16:23:19
+427,Kallink Labs,kallink.eu,fintech ,NL,206,2025-12-10 18:52:07
+428,Tenfield AG,tenfield.io,eCommerce,DE,110,2026-06-26 15:04:03
+429,Halgrid AG,halgrid.de,recruiting,NL,253,2026-06-25 08:19:05
+430,Solscale Digital,solscale.de,saas,DE,159,2026-07-04 15:04:54
+431,Lumpeak Labs,lumpeak.de,Professional Services,DE,6,2026-05-03 10:33:28
+432,Isocrest Digital,isocrest.io,Recruitment,NL,89,2026-08-13 17:36:58
+433,Kinrise Partners,kinrise.io,Ecommerce,DE,10,2026-07-09 08:23:23
+434,Nexhive Systems,nexhive.de,recruiting,DE,16,2025-07-31 11:58:56
+435,Isogrid Digital,isogrid.de,FinTech,AE,18,2025-12-21 11:08:50
+436,Velbeam AG,velbeam.eu,FinTech,AE,21,2025-08-02 15:47:43
+437,Lioframe Systems,lioframe.eu,professional services,DE,160,2026-08-10 09:57:08
+438,Isofield Digital,isofield.io,FinTech,CH,107,2026-05-18 16:38:15
+439,Dalvale GmbH,dalvale.io,professional services,GB,43,2026-01-06 13:48:10
+440,Velcore Partners,velcore.eu,Ecommerce,CH,23,2026-08-03 09:24:13
+441,Tenstone Digital,tenstone.de,Recruitment,DE,18,2025-08-06 09:40:46
+442,Rhoframe Digital,rhoframe.com,recruiting,AT,63,2026-09-07 18:21:04
+443,Ulmglow Solutions,ulmglow.com,SaaS,AE,13,2025-09-09 11:26:41
+444,Traridge Systems,traridge.io,fintech ,GB,20,2026-04-06 15:14:39
+445,Arcbeam Group,arcbeam.de,eCommerce,DE,28,2026-06-14 16:01:58
+446,Arcflow Labs,arcflow.com,eCommerce,AT,24,2025-04-24 11:00:32
+447,Zenflow Systems,zenflow.com,FinTech,DE,26,2026-06-25 08:00:52
+448,Tencore Partners,tencore.eu,professional services,DE,48,2025-07-17 13:13:32
+449,Solworks Digital,solworks.eu, SaaS ,DE,126,2025-09-04 14:57:51
+450,Cormint AG,cormint.eu,fintech ,NL,7,2025-10-26 17:12:47
+451,Ovabase Labs,ovabase.eu,recruiting,DE,19,2025-09-27 18:20:09
+452,Vexlane AG,vexlane.de, SaaS ,AE,11,2025-11-19 13:09:37
+453,Nordhub Labs,nordhub.de,Recruitment,FR,19,2026-05-29 12:34:35
+454,Lioloop Digital,lioloop.eu,FinTech,NL,16,2026-05-10 16:21:40
+455,Casspring Labs,casspring.io,Staffing,AT,14,2026-08-22 14:47:28
+456,Velstack Digital,velstack.de,Software,FR,58,2025-06-07 12:36:38
+457,Velline GmbH,velline.de,SaaS,GB,64,2026-01-14 12:17:54
+458,Wenshift GmbH,wenshift.com, SaaS ,CH,8,2026-04-08 17:04:53
+459,Hedgrid Digital,hedgrid.eu,Staffing,AE,26,2026-04-23 08:31:02
+460,Kinmark Systems,kinmark.com,E-commerce,FR,73,2026-05-29 10:05:33
+461,Fenframe Systems,fenframe.de,Ecommerce,NL,49,2026-03-13 13:37:03
+462,Rhobloom GmbH,rhobloom.io,Software,DE,3,2025-07-23 12:12:05
+463,Marscale Systems,marscale.eu,Consulting,GB,43,2026-09-30 15:59:37
+464,Marlink Group,marlink.com,saas,DE,62,2026-04-15 16:50:02
+465,Quagrid Digital,quagrid.de, SaaS ,NL,29,2026-01-28 10:54:07
+466,Plabase Partners,plabase.de,recruiting,AE,34,2025-07-28 10:10:00
+467,Juncrest AG,juncrest.de,Software,FR,4,2026-03-22 12:28:10
+468,Tenspring Labs,tenspring.de,E-commerce,GB,12,2025-12-16 18:43:21
+469,Trapeak GmbH,trapeak.com,fintech ,FR,227,2026-08-04 14:40:11
+470,Corbeam Partners,corbeam.io,Fintech,DE,3,2025-12-13 17:30:20
+471,Solharbor Solutions,solharbor.com,professional services,DE,11,2026-08-01 12:56:11
+472,Zenline Partners,zenline.de,Ecommerce,FR,190,2026-04-06 10:24:40
+473,Vellane AG,vellane.io,Software,AT,40,2026-10-10 16:51:04
+474,Zenharbor GmbH,zenharbor.io, SaaS ,GB,43,2025-12-16 18:00:42
+475,Caswave Labs,caswave.io,Recruitment,NL,3,2026-08-18 10:23:13
+476,Kinbase Labs,kinbase.io,FinTech,DE,36,2026-02-12 17:03:21
+477,Ulmframe GmbH,ulmframe.io,Ecommerce,AE,56,2025-10-08 17:16:44
+478,Rhoport Partners,rhoport.com,eCommerce,NL,10,2026-05-22 13:14:37
+479,Wencore Solutions,wencore.eu,Staffing,DE,27,2026-07-31 12:51:23
+480,Kalframe Labs,kalframe.de,Consulting,NL,41,2025-07-08 14:51:06
+481,Fenrise Partners,fenrise.de,Fintech,DE,38,2025-09-07 15:29:03
+482,Pexwave Labs,pexwave.io,eCommerce,GB,3,2026-02-27 13:18:53
+483,Quastone Partners,quastone.eu,SaaS,CH,5,2026-10-15 10:57:24
+484,Plamint AG,plamint.io,recruiting,CH,27,2025-11-11 09:06:50
+485,Tenlink Digital,tenlink.io,Ecommerce,NL,97,2025-01-09 11:35:38
+486,Zenhive AG,zenhive.com, SaaS ,NL,135,2026-08-01 08:06:18
+487,Nordpeak AG,nordpeak.io,E-commerce,CH,55,2025-03-02 12:51:22
+488,Isodock Group,isodock.io,Consulting,GB,4,2025-04-11 14:01:10
+489,Droframe Systems,droframe.com,fintech ,DE,121,2025-07-06 17:29:51
+490,Isorise GmbH,isorise.com,recruiting,DE,73,2026-05-29 13:10:11
+491,Orbforge Systems,orbforge.com,Staffing,GB,42,2025-10-03 08:37:40
+492,Velleaf Solutions,velleaf.io,Staffing,FR,62,2026-07-23 14:50:21
+493,Zenbridge AG,zenbridge.eu,Fintech,NL,77,2025-07-03 11:31:51
+494,Casmint Labs,casmint.eu,saas,CH,76,2026-08-16 09:40:10
+495,Plavale AG,plavale.de,Consulting,GB,22,2026-01-16 12:41:10
+496,Talnest AG,talnest.eu,FinTech,AT,12,2025-10-24 15:10:32
+497,Rioscale Group,rioscale.eu,recruiting,DE,7,2025-12-09 13:56:26
+498,Nordspring GmbH,nordspring.io,fintech ,NL,5,2026-09-20 18:47:01
+499,Grayard Solutions,grayard.eu, SaaS ,AT,67,2025-01-29 13:23:15
+500,Corshift Partners,corshift.eu,SaaS,NL,28,2025-06-02 08:34:31
+501,Kalwave Labs,kalwave.eu,eCommerce,FR,4,2026-01-08 10:25:46
+502,Zencrest AG,zencrest.com,Fintech,CH,13,2025-09-13 13:07:29
+503,Eliyard Solutions,eliyard.de,fintech ,DE,23,2025-08-01 16:35:24
+504,Quaspring Solutions,quaspring.com,Recruitment,CH,12,2026-07-25 18:02:23
+505,Bristack Labs,bristack.de,SaaS,AE,40,2026-07-17 08:32:13
+506,Arcleaf GmbH,arcleaf.de,recruiting,GB,161,2025-10-12 17:17:16
+507,Bexglow AG,bexglow.com,saas,CH,98,2026-01-13 16:58:45
+508,Liospring Labs,liospring.eu,FinTech,GB,44,2026-08-07 08:22:37
+509,Marbeam Group,marbeam.com,eCommerce,FR,15,2026-04-18 14:14:44
+510,Talfield Group,talfield.eu,Consulting,GB,7,2026-09-24 18:45:03
+511,Kalnest Labs,kalnest.de,Staffing,CH,32,2026-06-08 10:27:43
+512,Zenscale Labs,zenscale.de,Staffing,DE,7,2025-06-17 15:15:38
+513,Tenmark Group,tenmark.de,Ecommerce,GB,5,2025-11-14 14:55:49
+514,Margate Labs,margate.com,professional services,FR,24,2026-02-13 14:35:53
+515,Nexridge AG,nexridge.de,Recruitment,DE,42,2026-10-14 11:21:59
+516,Corridge GmbH,corridge.de,recruiting,CH,9,2026-01-19 15:57:53
+517,Lumpoint AG,lumpoint.eu,Ecommerce,FR,44,2026-03-17 15:17:54
+518,Pexstone Labs,pexstone.io,Fintech,FR,22,2026-03-02 17:47:36
+519,Eliharbor AG,eliharbor.eu,Ecommerce,GB,38,2026-09-25 17:43:51
+520,Grabridge Partners,grabridge.eu,professional services,NL,53,2026-03-03 15:30:02
+521,Talspring Partners,talspring.eu, SaaS ,DE,65,2025-10-24 16:07:33
+522,Lioridge Solutions,lioridge.io,Staffing,DE,55,2026-05-24 16:15:42
+523,Nexline Digital,nexline.com,Fintech,GB,25,2026-09-13 11:14:08
+524,Solgate AG,solgate.io,professional services,CH,80,2026-08-16 18:24:27
+525,Marharbor Solutions,marharbor.io,Professional Services,AT,4,2026-09-21 08:26:59
+526,Halbeam Digital,halbeam.com,Consulting,CH,173,2026-08-11 10:25:51
+527,Moshub GmbH,moshub.com,professional services,DE,49,2025-11-13 14:28:27
+528,Arcyard GmbH,arcyard.eu,fintech ,DE,5,2026-06-28 18:30:15
+529,Zenvale Systems,zenvale.com,SaaS,GB,61,2025-07-12 08:23:14
+530,Nordbase Labs,nordbase.com,professional services,GB,8,2026-07-20 09:16:27
+531,Eligate AG,eligate.io,eCommerce,DE,20,2026-06-13 16:28:15
+532,Moscrest GmbH,moscrest.de,saas,AE,11,2026-05-14 15:58:56
+533,Ovahive Digital,ovahive.de,Professional Services,GB,27,2025-08-30 18:40:35
+534,Solbase Labs,solbase.de,Fintech,FR,44,2026-06-26 17:01:30
+535,Kalcrest GmbH,kalcrest.io,Consulting,FR,24,2026-02-28 12:27:39
+536,Caspath Digital,caspath.de,eCommerce,DE,134,2026-06-25 14:19:05
+537,Talrise Labs,talrise.com,FinTech,AT,43,2026-01-25 17:39:17
+538,Stobloom AG,stobloom.com,fintech ,FR,89,2026-05-31 15:31:48
+539,Grawave GmbH,grawave.de,Consulting,DE,7,2026-07-12 09:07:47
+540,Dalmint Partners,dalmint.de, SaaS ,AE,12,2025-12-29 15:02:24
+541,Ovaforge Digital,ovaforge.eu,Fintech,GB,45,2026-05-25 11:36:55
+542,Plaflow Digital,plaflow.io,fintech ,DE,23,2026-02-19 18:54:35
+543,Rioridge Group,rioridge.de,Recruitment,DE,62,2026-04-29 12:55:10
+544,Kinloop Partners,kinloop.eu,Software,GB,67,2025-07-19 08:17:38
+545,Zenstone Digital,zenstone.com,fintech ,GB,105,2026-05-11 18:34:07
+546,Nexcore GmbH,nexcore.com,Professional Services,NL,32,2026-01-04 12:23:02
+547,Falforge Digital,falforge.com,Fintech,GB,48,2026-08-06 10:49:26
+548,Pexnest Systems,pexnest.io,professional services,AT,3,2026-01-10 10:28:31
+549,Ulmgrid Digital,ulmgrid.io,Fintech,DE,7,2025-06-15 08:16:08
+550,Ovafield GmbH,ovafield.com,E-commerce,AT,3,2025-05-16 08:47:54
+551,Ovaspring Digital,ovaspring.de,eCommerce,FR,30,2026-05-31 15:46:25
+552,Casyard Group,casyard.com,professional services,CH,37,2026-06-17 09:29:34
+553,Zenstack Digital,zenstack.io,E-commerce,NL,12,2026-07-30 10:24:09
+554,Hedforge GmbH,hedforge.com,E-commerce,FR,31,2026-05-03 16:56:40
+555,Caspeak Solutions,caspeak.de,FinTech,GB,19,2025-12-05 13:26:39
+556,Velflow Partners,velflow.io,recruiting,DE,34,2026-10-15 14:54:16
+557,Velspring GmbH,velspring.de,SaaS,DE,17,2026-09-22 15:42:36
+558,Isopath Labs,isopath.eu,fintech ,CH,59,2026-10-01 18:45:22
+559,Quaworks Systems,quaworks.de,professional services,AT,62,2025-10-14 18:06:08
+560,Dalhub Solutions,dalhub.de,Fintech,DE,48,2025-07-08 08:58:06
+561,Plaloop Digital,plaloop.com,Staffing,AT,54,2026-10-13 09:24:20
+562,Plamark Digital,plamark.com,Professional Services,DE,112,2026-06-21 13:30:07
+563,Velrise Group,velrise.com,E-commerce,DE,21,2026-05-24 12:18:31
+564,Drogate Solutions,drogate.io,Fintech,FR,301,2025-07-11 09:12:11
+565,Ovadock Group,ovadock.com,Ecommerce,AE,8,2026-07-31 17:14:29
+566,Trawave Group,trawave.com,Consulting,DE,8,2026-06-23 10:34:03
+567,Marforge Digital,marforge.io,Consulting,GB,5,2026-08-25 09:57:29
+568,Zenhub AG,zenhub.io,eCommerce,AE,20,2026-09-16 11:24:45
+569,Dalbloom AG,dalbloom.de,Professional Services,AT,26,2026-07-18 17:40:29
+570,Lioline AG,lioline.io,Consulting,AE,45,2025-09-04 10:11:57
+571,Casridge GmbH,casridge.de,Staffing,GB,33,2026-09-07 08:26:13
+572,Pexscale Partners,pexscale.de,Consulting,DE,3,2025-11-11 11:46:05
+573,Rioloop Labs,rioloop.de,FinTech,AE,3,2026-08-14 12:09:17
+574,Isolane Solutions,isolane.com,recruiting,AE,43,2025-01-22 16:01:03
+575,Mosframe AG,mosframe.eu,Professional Services,CH,24,2025-07-24 14:21:12
+576,Wenline Labs,wenline.com,Consulting,DE,30,2025-08-13 14:21:06
+577,Isoharbor Solutions,isoharbor.de,fintech ,DE,3,2025-11-06 10:15:34
+578,Plahub Group,plahub.eu,Ecommerce,AE,7,2026-09-28 18:52:25
+579,Talpeak Systems,talpeak.de,Professional Services,DE,15,2026-04-24 18:27:02
+580,Zenbase Group,zenbase.com,Fintech,FR,3,2025-12-12 14:16:47
+581,Marframe AG,marframe.eu,Consulting,CH,46,2025-10-02 17:24:20
+582,Fenwave Labs,fenwave.com,professional services,AT,9,2025-11-18 10:45:38
+583,Mosgrid Group,mosgrid.de, SaaS ,DE,70,2026-07-02 14:16:00
+584,Junbridge AG,junbridge.eu,professional services,DE,21,2026-01-17 08:01:42
+585,Lumscale Labs,lumscale.de,Professional Services,DE,25,2025-07-28 10:47:02
+586,Wenpeak Systems,wenpeak.com, SaaS ,DE,61,2026-08-30 11:05:37
+587,Falflow GmbH,falflow.io,Recruitment,AT,51,2026-08-04 11:36:23
+588,Solstone Solutions,solstone.eu,fintech ,GB,37,2026-04-20 08:57:18
+589,Pexflow GmbH,pexflow.com,professional services,CH,57,2026-03-08 10:44:56
+590,Hedspring Partners,hedspring.de,Fintech,DE,14,2026-09-25 10:57:12
+591,Bridock Systems,bridock.com,Consulting,AT,16,2025-04-29 11:28:39
+592,Caslane Group,caslane.io,Recruitment,GB,53,2025-06-23 10:13:39
+593,Quagate Partners,quagate.io, SaaS ,DE,13,2026-09-19 14:24:10
+594,Bexyard Systems,bexyard.eu,Ecommerce,FR,202,2026-03-24 15:39:41
+595,Lumforge Partners,lumforge.de,Fintech,AT,19,2026-07-07 13:22:07
+596,Lumleaf AG,lumleaf.eu,Software,NL,43,2026-01-06 14:31:24
+597,Liopath Group,liopath.eu,recruiting,FR,95,2026-03-15 16:38:42
+598,Lumfield AG,lumfield.de,saas,NL,67,2026-03-12 17:15:43
+599,Ovabridge Labs,ovabridge.eu,fintech ,CH,27,2025-11-02 08:46:31
+600,Dromint Partners,dromint.de,SaaS,GB,37,2025-11-03 13:36:33
+601,Briforge Partners,briforge.com,fintech ,AT,64,2026-07-05 12:34:11
+602,Hedleaf Digital,hedleaf.eu, SaaS ,FR,13,2025-02-11 10:09:33
+603,Pladock Labs,pladock.eu,recruiting,DE,35,2025-06-14 11:52:18
+604,Arcpoint Group,arcpoint.de,FinTech,DE,9,2026-07-19 14:12:54
+605,Riopeak Partners,riopeak.eu,Fintech,NL,8,2025-03-24 12:59:52
+606,Lumcrest GmbH,lumcrest.io,professional services,DE,6,2026-08-13 11:11:04
+607,Lumcore Systems,lumcore.eu,saas,DE,219,2025-03-18 14:51:55
+608,Nexleaf Labs,nexleaf.eu,Staffing,DE,132,2026-07-25 12:34:05
+609,Vexleaf Solutions,vexleaf.de,professional services,CH,12,2026-04-13 14:04:24
+610,Hedyard Partners,hedyard.eu,saas,GB,34,2025-09-28 18:26:30
+611,Liobridge AG,liobridge.eu,fintech ,NL,27,2026-07-15 09:38:06
+612,Quapeak Systems,quapeak.com,Recruitment,NL,65,2026-08-02 17:29:08
+613,Nordrise GmbH,nordrise.de,Consulting,FR,21,2025-11-14 12:29:59
+614,Isolink Digital,isolink.io,Consulting,NL,22,2025-12-02 11:57:52
+615,Caspoint Digital,caspoint.com,Consulting,FR,14,2026-07-13 15:15:39
+616,Bribase Systems,bribase.eu,E-commerce,CH,17,2026-10-14 15:18:27
+617,Hedworks Labs,hedworks.com,Staffing,FR,33,2026-02-26 12:52:55
+618,Corwave Solutions,corwave.io,Fintech,AE,5,2026-01-16 11:56:21
+619,Vexridge Solutions,vexridge.io,FinTech,DE,7,2025-12-19 16:11:55
+620,Nordyard Systems,nordyard.de,recruiting,GB,213,2026-06-06 10:48:31
+621,Cashive Solutions,cashive.com,fintech ,GB,8,2026-08-24 15:07:30
+622,Corharbor GmbH,corharbor.de,E-commerce,AE,5,2025-06-02 17:43:53
+623,Briframe Partners,briframe.com,eCommerce,CH,35,2025-01-25 15:04:21
+624,Casscale Labs,casscale.com,Ecommerce,DE,132,2026-08-15 10:12:53
+625,Nexharbor GmbH,nexharbor.com, SaaS ,CH,67,2026-03-05 09:51:17
+626,Eliwave Labs,eliwave.io,Professional Services,CH,18,2025-12-25 14:10:52
+627,Talgate GmbH,talgate.io,SaaS,NL,37,2025-03-26 13:12:08
+628,Mosbloom Labs,mosbloom.eu,Ecommerce,DE,4,2026-06-27 14:54:43
+629,Falstack Partners,falstack.de,Fintech,FR,37,2025-09-30 08:26:04
+630,Junvale Labs,junvale.eu,Fintech,AT,95,2026-03-17 13:19:42
+631,Fenleaf GmbH,fenleaf.eu,FinTech,GB,32,2026-08-10 18:38:28
+632,Eliridge GmbH,eliridge.de,recruiting,DE,52,2026-10-03 14:42:43
+633,Tenport Digital,tenport.com,Software,DE,20,2026-01-03 08:15:47
+634,Bribeam Digital,bribeam.de,Ecommerce,DE,125,2026-09-27 14:06:45
+635,Arcglow Solutions,arcglow.de,E-commerce,DE,60,2026-09-02 18:39:42
+636,Quaglow Group,quaglow.com,eCommerce,DE,26,2026-03-05 17:27:14
+637,Junloop AG,junloop.de,Professional Services,DE,13,2026-02-13 08:34:56
+638,Ovastone GmbH,ovastone.com,Staffing,DE,36,2025-07-21 09:30:47
+639,Casfield AG,casfield.eu,E-commerce,CH,61,2026-06-15 17:42:31
+640,Marfield Systems,marfield.eu,Consulting,CH,25,2025-07-07 12:45:49
+641,Dalwave Systems,dalwave.de,fintech ,DE,25,2025-01-05 11:34:00
+642,Traframe Systems,traframe.com,saas,NL,35,2026-10-08 09:52:22
+643,Talbloom Digital,talbloom.eu,Professional Services,DE,72,2025-04-27 12:16:48
+644,Bexstack AG,bexstack.com,FinTech,DE,13,2026-08-23 11:26:34
+645,Corworks GmbH,corworks.com,SaaS,NL,12,2025-09-03 08:47:10
+646,Ulmstone GmbH,ulmstone.com,Staffing,FR,16,2025-04-28 18:46:05
+647,Kinleaf Labs,kinleaf.com,SaaS,GB,17,2026-05-22 08:07:13
+648,Ulmmint Labs,ulmmint.com,Staffing,GB,11,2026-08-30 10:18:10
+649,Elirise Partners,elirise.io,Fintech,CH,49,2026-03-16 08:14:16
+650,Halpoint AG,halpoint.com,professional services,DE,23,2026-03-11 11:04:59
+651,Ovaworks AG,ovaworks.io,professional services,DE,10,2026-03-02 17:12:06
+652,Mosshift Systems,mosshift.io,Consulting,AT,5,2026-09-14 11:44:06
+653,Stobeam Systems,stobeam.de, SaaS ,GB,3,2026-05-02 13:32:12
+654,Grastone AG,grastone.com,eCommerce,GB,17,2025-11-03 18:32:00
+655,Dalrise Systems,dalrise.io,Professional Services,FR,15,2026-09-07 18:10:05
+656,Stolane Systems,stolane.eu,Ecommerce,CH,147,2025-10-18 15:49:13
+657,Graflow Group,graflow.com,saas,CH,21,2026-06-16 10:40:40
+658,Velbase Systems,velbase.com,professional services,AT,46,2026-08-13 08:06:31
+659,Pexrise Systems,pexrise.io,Professional Services,CH,4,2026-05-25 17:13:29
+660,Rhomark AG,rhomark.io,FinTech,NL,19,2026-04-23 17:15:37
+661,Hedlane Labs,hedlane.com,E-commerce,DE,31,2026-10-10 10:05:30
+662,Vexwave Labs,vexwave.de,saas,NL,37,2026-01-14 17:54:00
+663,Stomint Solutions,stomint.io,E-commerce,NL,43,2026-03-09 13:49:01
+664,Junwave AG,junwave.de, SaaS ,AT,20,2026-09-25 08:18:40
+665,Bexgate Systems,bexgate.de,saas,NL,30,2026-10-14 16:22:33
+666,Marglow Partners,marglow.com,FinTech,DE,16,2026-09-16 13:30:25
+667,Talworks GmbH,talworks.com,Consulting,NL,5,2026-05-24 18:27:06
+668,Tralink Systems,tralink.com,Professional Services,GB,4,2025-05-28 09:33:50
+669,Bexcrest Labs,bexcrest.io,Recruitment,DE,5,2025-07-14 11:45:27
+670,Drostack Digital,drostack.eu,FinTech,GB,29,2025-11-07 14:19:17
+671,Ulmfield Digital,ulmfield.eu, SaaS ,CH,29,2026-03-05 11:17:51
+672,Marcore Systems,marcore.de,Staffing,AT,23,2025-07-25 16:53:55
+673,Talstack GmbH,talstack.eu,Fintech,DE,21,2026-04-19 09:30:49
+674,Tenlane Labs,tenlane.eu,recruiting,GB,12,2026-05-16 09:20:25
+675,Vexnest AG,vexnest.de,professional services,AE,79,2025-02-16 16:10:16
+676,Junworks Systems,junworks.io,Software,FR,42,2025-05-08 08:35:27
+677,Lumport Digital,lumport.de,eCommerce,AE,25,2026-03-21 14:23:01
+678,Marvale Solutions,marvale.eu,eCommerce,AT,141,2026-06-27 15:58:53
+679,Marworks Digital,marworks.io,professional services,DE,54,2025-09-16 13:51:09
+680,Tencrest Digital,tencrest.de,Staffing,NL,106,2026-01-24 11:39:20
+681,Bexridge Partners,bexridge.eu,Ecommerce,NL,135,2025-05-02 18:20:54
+682,Falshift Systems,falshift.com,Ecommerce,GB,26,2026-07-10 11:30:41
+683,Marmark Systems,marmark.io,E-commerce,DE,8,2025-04-14 10:00:57
+684,Bexhub Partners,bexhub.eu,Recruitment,DE,4,2026-05-30 10:39:34
+685,Fenspring Labs,fenspring.io,FinTech,DE,8,2026-04-17 15:02:52
+686,Fenharbor Digital,fenharbor.eu,Consulting,CH,14,2026-08-16 08:34:19
+687,Quanest Systems,quanest.de,Fintech,AE,105,2026-03-05 17:29:15
+688,Liopeak GmbH,liopeak.de,Ecommerce,CH,159,2025-11-28 15:42:05
+689,Rhostack Partners,rhostack.com,recruiting,AT,24,2026-08-03 10:55:35
+690,Talharbor Solutions,talharbor.eu,fintech ,GB,99,2026-07-26 18:18:52
+691,Gragrid Digital,gragrid.de, SaaS ,DE,86,2026-04-24 13:54:27
+692,Brilane Partners,brilane.io,professional services,CH,32,2026-02-23 12:27:55
+693,Riopoint GmbH,riopoint.eu,SaaS,GB,12,2026-09-03 12:42:42
+694,Bexshift GmbH,bexshift.eu,FinTech,AT,17,2025-10-14 18:10:44
+695,Orbharbor Partners,orbharbor.io,recruiting,GB,24,2026-02-08 10:27:35
+696,Hednest AG,hednest.de,fintech ,CH,36,2025-09-12 10:53:18
+697,Elifield AG,elifield.eu,Fintech,AT,196,2026-04-27 10:12:49
+698,Moscore Solutions,moscore.eu,Software,AE,177,2026-10-15 12:25:14
+699,Tenframe AG,tenframe.de,Software,GB,21,2025-01-20 08:54:45
+700,Pexpoint Systems,pexpoint.io,Software,DE,56,2025-12-11 14:56:37
+701,Arcfield Solutions,arcfield.de,Consulting,GB,6,2026-04-02 10:13:15
+702,Drobridge Partners,drobridge.eu,E-commerce,FR,22,2025-05-24 14:18:24
+703,Solspring AG,solspring.eu,SaaS,CH,16,2026-10-08 08:23:43
+704,Nexlink Labs,nexlink.io,eCommerce,DE,25,2026-01-12 08:23:50
+705,Casdock Digital,casdock.eu,Professional Services,AT,5,2025-04-22 13:07:31
+706,Junpoint GmbH,junpoint.com,E-commerce,AE,7,2026-02-28 16:56:43
+707,Nexforge AG,nexforge.com,SaaS,AT,29,2026-02-13 14:09:54
+708,Liohub GmbH,liohub.com,Professional Services,FR,9,2025-03-29 18:25:15
+709,Lioscale Systems,lioscale.com,E-commerce,AE,11,2026-05-25 09:44:56
+710,Kinpath Partners,kinpath.com,E-commerce,GB,24,2026-06-19 15:44:37
+711,Riolane Solutions,riolane.io,recruiting,CH,76,2025-08-28 15:10:59
+712,Corlink Partners,corlink.com,Staffing,CH,6,2025-04-23 14:27:03
+713,Brispring Group,brispring.eu,fintech ,DE,13,2026-09-30 18:58:25
+714,Kinvale GmbH,kinvale.com, SaaS ,DE,28,2026-05-19 15:55:55
+715,Bexnest AG,bexnest.de,E-commerce,DE,7,2025-04-18 14:26:52
+716,Kinlink Group,kinlink.eu,FinTech,AE,23,2025-07-20 09:31:58
+717,Wenforge Partners,wenforge.de,Recruitment,AT,72,2025-03-30 08:12:51
+718,Zenworks Digital,zenworks.io,Fintech,AT,29,2025-03-19 10:23:20
+719,Halbridge Partners,halbridge.eu,fintech ,CH,40,2026-10-07 16:21:12
+720,Gracore GmbH,gracore.de,fintech ,AE,17,2026-08-29 13:32:55
+721,Orbvale Labs,orbvale.io,professional services,AT,46,2026-08-30 12:08:08
+722,Marpath AG,marpath.eu,recruiting,AT,28,2026-06-25 11:11:35
+723,Plaridge Labs,plaridge.de,saas,FR,10,2026-04-29 14:47:51
+724,Fenpeak Labs,fenpeak.com,Professional Services,AE,41,2026-01-30 15:50:15
+725,Rhopeak Group,rhopeak.com,professional services,FR,12,2025-02-18 10:30:03
+726,Dalyard Solutions,dalyard.io,Recruitment,DE,27,2026-07-30 13:16:44
+727,Eligrid AG,eligrid.com,Recruitment,FR,25,2026-07-21 11:23:45
+728,Kinspring GmbH,kinspring.eu,E-commerce,CH,87,2026-01-16 08:54:00
+729,Hedframe Labs,hedframe.de,Ecommerce,DE,10,2026-09-02 12:21:00
+730,Lumshift Solutions,lumshift.com,Consulting,GB,10,2026-04-16 15:07:12
+731,Ovaleaf Digital,ovaleaf.com,professional services,FR,5,2026-10-01 16:14:53
+732,Liocrest Digital,liocrest.eu,FinTech,DE,16,2026-03-23 09:29:09
+733,Traforge AG,traforge.com,professional services,AE,40,2026-09-07 11:39:56
+734,Isoforge Group,isoforge.eu,saas,DE,44,2026-08-23 15:10:10
+735,Droworks Partners,droworks.de,Professional Services,DE,19,2026-01-27 09:22:30
+736,Casgate Digital,casgate.com,Software,NL,22,2026-05-27 17:28:25
+737,Arcnest Partners,arcnest.eu,E-commerce,DE,6,2026-10-10 09:59:32
+738,Talhive Solutions,talhive.de,saas,DE,26,2025-11-23 13:22:01
+739,Corline Labs,corline.io,recruiting,AE,40,2025-11-26 14:40:34
+740,Talpoint Digital,talpoint.com,Staffing,CH,12,2026-07-12 16:09:30
+741,Briflow GmbH,briflow.io,recruiting,FR,15,2026-03-21 16:42:33
+742,Tenleaf Group,tenleaf.com,Professional Services,DE,14,2026-07-12 16:25:43
+743,Isonest Solutions,isonest.eu,Software,DE,24,2025-11-19 09:22:16
+744,Casframe Labs,casframe.com,fintech ,DE,18,2026-06-19 13:23:08
+745,Ulmwave Group,ulmwave.eu,professional services,DE,68,2026-06-04 14:34:04
+746,Pexstack GmbH,pexstack.io,Consulting,NL,37,2026-04-10 09:39:59
+747,Kalport GmbH,kalport.de,FinTech,DE,6,2025-08-30 14:27:47
+748,Vexcrest Labs,vexcrest.com,Ecommerce,DE,76,2025-03-23 15:22:11
+749,Halglow Systems,halglow.de,Recruitment,AT,21,2026-07-14 10:05:20
+750,Nexbeam Systems,nexbeam.de,Software,FR,28,2026-07-13 13:01:06
+751,Arcridge Digital,arcridge.com,saas,FR,37,2026-04-27 15:30:35
+752,Velhub Systems,velhub.de,Recruitment,DE,7,2026-07-31 17:04:28
+753,Marflow Solutions,marflow.de,recruiting,AT,19,2026-06-17 09:41:16
+754,Pexframe Digital,pexframe.de,saas,DE,178,2026-05-17 08:14:58
+755,Solframe Group,solframe.com, SaaS ,AE,25,2026-03-20 12:54:43
+756,Zenwave Group,zenwave.io,Ecommerce,AE,215,2026-09-30 17:50:22
+757,Brimint Solutions,brimint.de,professional services,AT,33,2026-05-06 13:33:06
+758,Rhopath Group,rhopath.eu,FinTech,DE,6,2025-11-06 13:18:52
+759,Gramint AG,gramint.com,eCommerce,AE,35,2025-05-18 18:52:00
+760,Rhoscale Digital,rhoscale.io,Staffing,AT,15,2025-09-24 13:44:51
+761,Dalscale Digital,dalscale.com, SaaS ,DE,86,2026-06-05 11:16:46
+762,Dropeak Group,dropeak.io,SaaS,FR,102,2026-02-22 15:26:47
+763,Rioharbor Group,rioharbor.com,Fintech,FR,7,2025-06-29 17:50:16
+764,Liostone Solutions,liostone.eu,eCommerce,AE,27,2025-01-16 14:32:03
+765,Mosstack GmbH,mosstack.eu,Professional Services,DE,20,2026-02-04 13:14:28
+766,Hedhub GmbH,hedhub.com,Staffing,AE,9,2026-04-13 13:26:07
+767,Trastack Group,trastack.com,FinTech,AT,59,2026-09-02 10:03:20
+768,Bexline AG,bexline.de,FinTech,DE,26,2026-10-14 12:45:50
+769,Drohub Systems,drohub.de,saas,FR,74,2026-02-27 18:54:10
+770,Arcmark Group,arcmark.eu,SaaS,AT,35,2025-05-21 13:54:05
+771,Lumflow Solutions,lumflow.de,fintech ,FR,46,2025-03-21 13:15:51
+772,Zengrid AG,zengrid.eu, SaaS ,DE,84,2025-05-31 08:52:02
+773,Bricrest Labs,bricrest.de,E-commerce,GB,5,2026-09-03 10:02:32
+774,Dalpeak Solutions,dalpeak.eu,Consulting,NL,56,2025-04-07 10:42:43
+775,Planest Labs,planest.io,Recruitment,GB,25,2026-09-08 08:16:14
+776,Ovahub Systems,ovahub.de, SaaS ,AT,5,2026-01-11 12:06:45
+777,Kallane Group,kallane.com,eCommerce,AT,8,2026-04-02 15:17:19
+778,Plaleaf Systems,plaleaf.de,recruiting,DE,62,2025-10-07 14:05:09
+779,Fenmint Digital,fenmint.com,E-commerce,AE,36,2026-08-06 08:46:33
+780,Drorise Systems,drorise.eu,recruiting,AT,45,2025-08-12 15:13:52
+781,Halline Digital,halline.io,SaaS,FR,16,2026-04-05 08:58:29
+782,Orblane Systems,orblane.com,Recruitment,GB,43,2026-08-21 09:18:39
+783,Rioglow GmbH,rioglow.de,Fintech,AT,8,2026-01-22 18:26:12
+784,Solloop GmbH,solloop.de,eCommerce,CH,21,2025-10-14 12:28:14
+785,Velpoint AG,velpoint.de,recruiting,DE,9,2025-03-03 14:24:35
+786,Orbnest Labs,orbnest.com,Consulting,NL,90,2026-07-01 13:42:37
+787,Briglow AG,briglow.com,Staffing,DE,16,2026-08-21 18:53:42
+788,Talglow Systems,talglow.eu,E-commerce,CH,66,2026-05-21 08:55:13
+789,Briharbor Systems,briharbor.eu,Software,NL,19,2025-07-27 15:05:52
+790,Jundock AG,jundock.eu,Fintech,AE,168,2026-10-04 16:27:41
+791,Rioforge Labs,rioforge.de,fintech ,GB,7,2026-10-15 15:39:54
+792,Pexvale Group,pexvale.io,FinTech,DE,12,2025-07-08 12:22:20
+793,Nexnest Labs,nexnest.eu,fintech ,CH,4,2026-08-23 10:25:31
+794,Orbframe Group,orbframe.eu,SaaS,DE,10,2026-06-24 17:58:50
+795,Nordpath Labs,nordpath.de,FinTech,DE,61,2026-03-26 17:15:50
+796,Junlane Labs,junlane.io,saas,DE,39,2026-02-27 15:07:20
+797,Quamark Digital,quamark.eu,recruiting,AT,10,2026-09-07 17:37:58
+798,Kalflow Partners,kalflow.de,saas,GB,14,2025-11-24 11:36:53
+799,Isoyard GmbH,isoyard.eu,Ecommerce,GB,10,2026-03-25 12:25:52
+800,Velgate Digital,velgate.eu, SaaS ,AT,34,2026-03-19 09:59:17
+801,Junbeam Digital,junbeam.de,E-commerce,AE,24,2025-12-11 15:02:29
+802,Moshive Systems,moshive.io,Professional Services,AT,8,2026-09-23 16:46:14
+803,Arccrest Labs,arccrest.eu,Software,FR,50,2026-07-02 09:26:35
+804,Marloop Partners,marloop.eu,eCommerce,NL,32,2025-10-11 16:12:54
+805,Briport Systems,briport.io,eCommerce,NL,193,2026-04-11 15:54:23
+806,Plaglow Labs,plaglow.com,Ecommerce,CH,27,2026-05-14 14:49:45
+807,Rhoworks GmbH,rhoworks.io,SaaS,AT,54,2026-02-10 17:00:09
+808,Zendock AG,zendock.de,saas,GB,13,2025-01-03 09:21:13
+809,Hedharbor Solutions,hedharbor.eu,eCommerce,AE,17,2026-07-16 09:52:43
+810,Cordock Digital,cordock.com,E-commerce,AE,12,2025-09-14 15:20:10
+811,Bexlink Labs,bexlink.io,fintech ,AT,5,2026-05-10 14:53:12
+812,Casbeam GmbH,casbeam.io,Ecommerce,AE,6,2026-10-06 17:47:30
+813,Wenhub Solutions,wenhub.de,Software,DE,18,2026-09-04 14:30:56
+814,Rhogrid Digital,rhogrid.io,E-commerce,GB,84,2026-06-26 12:21:17
+815,Rhospring Digital,rhospring.eu,Professional Services,GB,41,2026-06-09 13:10:53
+816,Talridge GmbH,talridge.io,Professional Services,GB,57,2026-04-29 10:46:10
+817,Arcshift Digital,arcshift.eu,Consulting,GB,12,2025-08-07 14:31:28
+818,Kalrise GmbH,kalrise.eu,professional services,GB,24,2026-07-10 08:16:00
+819,Droloop Labs,droloop.com,Ecommerce,DE,25,2025-12-05 11:13:17
+820,Nexgate Systems,nexgate.eu,Recruitment,DE,45,2026-09-09 16:21:46
+821,Ulmnest Partners,ulmnest.eu,eCommerce,CH,12,2026-03-10 10:34:52
+822,Kinpeak Digital,kinpeak.de,FinTech,FR,51,2026-01-21 10:41:15
+823,Nexscale Solutions,nexscale.de,Software,GB,32,2026-07-09 17:37:16
+824,Talmint Group,talmint.com,Professional Services,AT,16,2025-07-03 14:38:44
+825,Fallink Labs,fallink.io,Ecommerce,AT,133,2025-09-30 15:53:47
+826,Ulmleaf Solutions,ulmleaf.io,professional services,AE,7,2026-04-02 18:02:37
+827,Velbridge Group,velbridge.com,professional services,NL,60,2025-08-22 08:03:05
+828,Zenmark Systems,zenmark.io,Fintech,AT,66,2026-07-21 08:33:59
+829,Pexbloom Systems,pexbloom.com,professional services,GB,73,2026-08-06 16:15:42
+830,Gralane Systems,gralane.com,Fintech,AE,13,2026-09-22 13:23:35
+831,Mosrise Partners,mosrise.eu,Consulting,FR,176,2026-01-28 14:50:03
+832,Arcrise Solutions,arcrise.io,professional services,FR,36,2026-04-08 11:19:23
+833,Halwave Systems,halwave.io,recruiting,AE,76,2025-07-17 09:34:21
+834,Drospring Digital,drospring.io,eCommerce,DE,105,2026-09-08 10:38:43
+835,Pexline Digital,pexline.io,Staffing,NL,26,2026-02-13 14:17:09
+836,Marbase AG,marbase.com,Professional Services,CH,23,2026-02-18 16:31:24
+837,Stoport AG,stoport.com,recruiting,NL,19,2026-05-28 09:15:00
+838,Ulmlane Labs,ulmlane.io,Consulting,FR,74,2025-12-28 17:48:27
+839,Nordmark Solutions,nordmark.eu,professional services,DE,102,2026-10-12 18:22:23
+840,Brinest Partners,brinest.com,saas,AT,84,2026-10-15 15:55:11
+841,Riostone Partners,riostone.eu,saas,DE,5,2025-12-01 09:48:45
+842,Traline AG,traline.com,Recruitment,DE,9,2026-07-20 15:31:58
+843,Kinglow GmbH,kinglow.com,Recruitment,NL,43,2025-10-24 09:39:47
+844,Wenfield Group,wenfield.com,FinTech,DE,25,2026-04-21 09:38:29
+845,Orbpoint AG,orbpoint.de,Consulting,GB,171,2026-09-28 18:23:08
+846,Zenmint Solutions,zenmint.eu, SaaS ,DE,165,2026-09-22 11:18:26
+847,Rioworks AG,rioworks.io,Staffing,AE,17,2025-05-23 15:56:13
+848,Ulmyard AG,ulmyard.eu,fintech ,DE,5,2026-03-30 15:27:43
+849,Nordpoint GmbH,nordpoint.de,Ecommerce,AT,19,2026-09-11 13:30:33
+850,Junspring Systems,junspring.de,Recruitment,GB,6,2026-04-24 18:40:22
+851,Casleaf Systems,casleaf.de,Fintech,GB,8,2026-03-14 11:01:18
+852,Tallane Labs,tallane.eu,Recruitment,CH,73,2026-07-22 12:39:16
+853,Drolane AG,drolane.com,saas,NL,18,2026-06-22 14:51:48
+854,Ulmbloom GmbH,ulmbloom.com,SaaS,AT,32,2025-10-31 09:18:17
+855,Mosworks Digital,mosworks.io,fintech ,DE,19,2025-04-25 08:19:36
+856,Stocore Solutions,stocore.eu,Consulting,GB,32,2026-08-19 09:41:55
+857,Quaflow Digital,quaflow.eu,fintech ,DE,26,2026-03-24 09:14:47
+858,Heddock GmbH,heddock.eu,recruiting,GB,6,2026-05-01 13:25:58
+859,Halmark Labs,halmark.com,Recruitment,DE,36,2026-05-21 08:38:52
+860,Rholoop GmbH,rholoop.com,professional services,FR,66,2026-09-28 10:51:12
+861,Bexframe GmbH,bexframe.io,Consulting,CH,16,2025-01-27 15:18:11
+862,Rhobeam Solutions,rhobeam.io,saas,GB,7,2026-08-27 08:16:14
+863,Mosforge Digital,mosforge.de,eCommerce,GB,33,2025-03-12 18:47:09
+864,Graridge Solutions,graridge.de,Ecommerce,DE,19,2025-05-23 11:54:06
+865,Falgrid Digital,falgrid.de,recruiting,CH,35,2026-03-12 18:26:12
+866,Stohub Systems,stohub.com,E-commerce,FR,7,2026-05-05 14:34:16
+867,Traworks GmbH,traworks.eu,E-commerce,DE,8,2026-06-14 13:11:22
+868,Nexbridge Digital,nexbridge.eu,Recruitment,DE,11,2026-08-24 09:56:02
+869,Bripoint Labs,bripoint.com,Software,AE,14,2026-07-31 16:57:57
+870,Quaharbor AG,quaharbor.de,professional services,NL,124,2026-08-24 18:06:41
+871,Stoflow AG,stoflow.de,Consulting,GB,101,2026-08-01 13:57:12
+872,Wenbloom Partners,wenbloom.com,Fintech,GB,48,2025-09-08 13:49:14
+873,Fenvale Digital,fenvale.de,recruiting,AE,68,2026-06-13 08:58:32
+874,Tragrid Solutions,tragrid.io,professional services,DE,25,2026-09-03 18:32:38
+875,Tenpoint Systems,tenpoint.com,professional services,AT,3,2026-03-12 13:17:21
+876,Granest AG,granest.eu,eCommerce,DE,57,2025-12-05 17:37:44
+877,Rhowave Partners,rhowave.de,SaaS,DE,51,2026-04-25 12:30:15
+878,Mospeak Digital,mospeak.io,recruiting,DE,22,2025-10-21 13:16:28
+879,Dalloop GmbH,dalloop.eu,eCommerce,GB,24,2025-09-24 10:33:42
+880,Arcgrid AG,arcgrid.eu, SaaS ,NL,178,2026-10-12 12:24:13
+881,Grashift GmbH,grashift.eu,Staffing,CH,14,2026-04-06 10:16:48
+882,Pexgrid Systems,pexgrid.com,Professional Services,FR,18,2026-09-19 17:23:48
+883,Moswave Labs,moswave.eu,Fintech,NL,59,2026-08-10 12:00:23
+884,Velharbor Digital,velharbor.com,E-commerce,NL,22,2025-08-15 12:27:30
+885,Ulmmark AG,ulmmark.eu,recruiting,DE,34,2026-09-18 10:37:40
+886,Falyard Group,falyard.eu,recruiting,DE,62,2026-04-09 13:06:38
+887,Eliglow Labs,eliglow.com,recruiting,NL,8,2026-06-08 14:29:03
+888,Ovarise Group,ovarise.com,Professional Services,DE,11,2025-09-28 12:49:40
+889,Vexhub Group,vexhub.io,E-commerce,CH,71,2026-01-10 13:26:59
+890,Solbridge Partners,solbridge.io,Software,NL,37,2025-09-24 18:04:28
+891,Talwave GmbH,talwave.io,E-commerce,FR,14,2025-12-22 12:37:03
+892,Kalstack Partners,kalstack.com,Software,FR,18,2026-05-19 11:48:39
+893,Ovamint Solutions,ovamint.io,FinTech,AT,7,2026-03-26 16:53:29
+894,Ulmpoint Systems,ulmpoint.de,Professional Services,CH,61,2026-04-20 12:00:08
+895,Hedport Digital,hedport.io,saas,DE,99,2026-07-23 12:33:03
+896,Nordfield GmbH,nordfield.com,FinTech,AE,134,2026-10-09 08:15:18
+897,Lionest Digital,lionest.de,Software,FR,15,2025-07-19 15:46:25
+898,Ovacrest Labs,ovacrest.io,Ecommerce,AT,25,2025-11-23 09:24:04
+899,Rhovale GmbH,rhovale.de,eCommerce,DE,10,2026-07-07 18:20:15
+900,Nordframe Group,nordframe.io,Consulting,GB,189,2026-04-16 13:50:02
+901,Falvale Group,falvale.eu,Professional Services,DE,8,2026-06-10 08:04:01
+902,Graframe Group,graframe.io,fintech ,NL,39,2025-11-24 18:33:05
+903,Dalpoint Partners,dalpoint.io,eCommerce,DE,5,2026-08-17 17:11:29
+904,Grapath Solutions,grapath.de,Staffing,FR,63,2025-10-15 18:25:15
+905,Zengate Labs,zengate.com,saas,GB,108,2025-09-29 11:34:15
+906,Fallane AG,fallane.io,Ecommerce,DE,51,2026-09-01 13:23:28
+907,Drowave Systems,drowave.io,fintech ,DE,34,2025-10-19 15:16:17
+908,Vexdock Solutions,vexdock.io,eCommerce,AT,65,2025-07-07 11:51:39
+909,Bexpath Digital,bexpath.eu,Staffing,DE,161,2025-06-15 16:56:10
+910,Pexmark Systems,pexmark.eu,fintech ,DE,51,2026-02-04 12:57:22
+911,Corbase Labs,corbase.eu,E-commerce,DE,27,2025-09-03 08:14:10
+912,Taldock Solutions,taldock.com,professional services,DE,22,2026-02-10 12:50:31
+913,Mosflow Solutions,mosflow.com,professional services,NL,26,2026-02-06 14:49:03
+914,Corhive Partners,corhive.de,SaaS,NL,16,2025-11-01 09:57:45
+915,Kinyard Labs,kinyard.io,Professional Services,DE,29,2025-10-25 16:33:10
+916,Corbloom Systems,corbloom.io,FinTech,CH,35,2025-02-24 11:01:33
+917,Quabridge Labs,quabridge.eu,Professional Services,AE,8,2026-02-27 17:25:19
+918,Fenglow GmbH,fenglow.eu,fintech ,NL,42,2026-02-28 09:23:55
+919,Ulmvale GmbH,ulmvale.eu,Professional Services,NL,42,2025-05-20 15:56:22
+920,Wenrise AG,wenrise.io,fintech ,CH,101,2026-02-27 18:20:27
+921,Elileaf Partners,elileaf.eu,Professional Services,GB,534,2026-03-03 08:44:44
+922,Plastack Group,plastack.com,Fintech,FR,4,2026-01-08 13:20:47
+923,Stobase Partners,stobase.io,fintech ,DE,47,2026-02-07 11:02:23
+924,Nexport Solutions,nexport.eu,SaaS,AE,31,2025-11-22 10:47:11
+925,Nordstack Digital,nordstack.com,saas,CH,23,2026-09-05 10:12:41
+926,Stogrid Solutions,stogrid.eu, SaaS ,NL,13,2026-02-17 12:01:26
+927,Nexstone GmbH,nexstone.io,SaaS,DE,208,2026-03-23 14:36:05
+928,Plaspring Solutions,plaspring.io,E-commerce,DE,30,2025-08-29 12:10:55
+929,Maryard GmbH,maryard.eu,Professional Services,DE,24,2026-08-19 11:21:09
+930,Plawave Digital,plawave.io,Professional Services,DE,106,2025-08-10 15:07:24
+931,Plabloom GmbH,plabloom.com,recruiting,DE,48,2026-01-31 15:23:54
+932,Arcbase Labs,arcbase.com, SaaS ,DE,200,2025-11-15 17:36:13
+933,Orbpath Digital,orbpath.com,Consulting,AT,80,2025-05-24 15:01:29
+934,Elidock AG,elidock.io,Staffing,NL,16,2026-01-13 17:42:47
+935,Lumstack Systems,lumstack.de,E-commerce,CH,22,2025-11-17 17:40:02
+936,Kinstack AG,kinstack.io,saas,AT,52,2026-05-07 14:53:27
+937,Fenflow Solutions,fenflow.com,Fintech,CH,8,2025-06-17 09:52:06
+938,Drofield Group,drofield.eu,Consulting,DE,11,2026-09-11 10:16:58
+939,Velmark Solutions,velmark.eu,FinTech,AE,9,2026-08-27 11:47:00
+940,Falmint Group,falmint.com,Recruitment,FR,16,2026-03-04 18:10:10
+941,Riolink Partners,riolink.de,Staffing,CH,33,2026-07-03 18:24:13
+942,Bexbridge Systems,bexbridge.io,FinTech,NL,69,2026-01-20 18:31:40
+943,Graworks Group,graworks.com,Fintech,CH,41,2025-06-14 16:11:25
+944,Dalport Partners,dalport.de,Consulting,DE,26,2026-07-23 09:30:44
+945,Liohive AG,liohive.de,FinTech,AE,69,2025-12-26 17:08:59
+946,Orbmint AG,orbmint.com,professional services,GB,3,2026-09-20 14:38:24
+947,Nordleaf Systems,nordleaf.com,recruiting,FR,8,2025-07-12 14:44:55
+948,Fenyard Solutions,fenyard.io,SaaS,FR,8,2026-01-06 11:31:44
+949,Quapath Partners,quapath.com, SaaS ,CH,9,2025-06-26 15:12:19
+950,Quadock Digital,quadock.de,recruiting,DE,26,2026-03-21 14:54:03
+951,Quascale Digital,quascale.de,Software,DE,53,2026-10-07 08:40:46
+952,Fenhub Labs,fenhub.de,Recruitment,AT,5,2025-07-08 12:26:48
+953,Arcframe Systems,arcframe.io,Software,AT,70,2025-02-24 11:54:04
+954,Tenhive Labs,tenhive.de,FinTech,NL,19,2025-09-09 14:16:57
+955,Hedridge Digital,hedridge.com,SaaS,DE,37,2026-02-27 15:57:52
+956,Pexloop GmbH,pexloop.eu,eCommerce,CH,72,2025-11-18 08:37:16
+957,Dalhive Group,dalhive.de,eCommerce,DE,76,2026-03-03 09:20:43
+958,Bexleaf Group,bexleaf.de,professional services,NL,3,2025-12-23 14:58:04
+959,Isoport Digital,isoport.de,Professional Services,AE,41,2026-07-28 12:04:53
+960,Plaline Digital,plaline.com,Fintech,NL,31,2026-05-06 08:04:49
+961,Ovapeak Partners,ovapeak.de,FinTech,CH,30,2026-01-21 16:52:08
+962,Kalridge Solutions,kalridge.io,E-commerce,FR,28,2025-03-14 13:20:12
+963,Tenstack AG,tenstack.io,E-commerce,DE,39,2026-09-28 11:52:28
+964,Lumbloom Systems,lumbloom.de,FinTech,FR,63,2026-08-11 09:51:37
+965,Stowave GmbH,stowave.eu,recruiting,AT,236,2026-02-24 10:34:11
+966,Tengrid AG,tengrid.eu,Ecommerce,AT,4,2025-11-10 11:55:44
+967,Wenbridge GmbH,wenbridge.de,Recruitment,GB,83,2026-07-31 08:05:42
+968,Ulmbase Partners,ulmbase.com,SaaS,DE,85,2026-06-19 18:09:17
+969,Elispring Digital,elispring.de,FinTech,DE,43,2026-07-30 09:36:50
+970,Velpeak AG,velpeak.eu,Ecommerce,FR,51,2026-04-25 18:22:01
+971,Velframe GmbH,velframe.com,SaaS,DE,52,2025-06-19 08:54:15
+972,Casbloom Partners,casbloom.com,Consulting,DE,49,2026-03-05 16:58:32
+973,Rhoharbor Group,rhoharbor.eu,Recruitment,GB,43,2026-08-15 10:59:44
+974,Halforge Labs,halforge.eu, SaaS ,DE,4,2025-08-28 15:18:54
+975,Solmint Group,solmint.eu,Staffing,FR,3,2026-07-06 09:21:10
+976,Bririse Partners,bririse.de,recruiting,FR,20,2025-05-31 18:34:25
+977,Bexlane Digital,bexlane.eu,Ecommerce,DE,69,2026-03-14 18:26:03
+978,Velyard GmbH,velyard.de,saas,DE,44,2026-06-04 09:46:10
+979,Hedpeak Systems,hedpeak.io,Fintech,AE,27,2026-10-10 12:40:27
+980,Casrise Digital,casrise.de,FinTech,GB,72,2026-07-31 10:53:58
+981,Ulmrise AG,ulmrise.de,Ecommerce,DE,3,2026-07-23 08:22:10
+982,Talframe GmbH,talframe.de,Fintech,AE,16,2026-09-24 13:16:50
+983,Kalbase Partners,kalbase.eu,Staffing,DE,63,2025-06-22 16:03:30
+984,Archive AG,archive.de,Recruitment,AT,18,2026-07-13 15:18:37
+985,Dalgate AG,dalgate.com,professional services,NL,54,2025-11-04 11:17:05
+986,Solport AG,solport.eu,Fintech,NL,3,2025-12-18 11:09:04
+987,Nordforge Digital,nordforge.eu,Recruitment,NL,28,2025-11-23 11:28:18
+988,Fenstone AG,fenstone.com,Consulting,AE,8,2026-05-06 17:17:55
+989,Isocore Partners,isocore.com,Recruitment,AE,21,2026-02-04 11:18:04
+990,Sollink Partners,sollink.io,recruiting,GB,30,2026-08-13 08:22:02
+991,Corgrid Systems,corgrid.eu,Ecommerce,DE,37,2026-07-13 08:38:14
+992,Mospath AG,mospath.eu,recruiting,GB,78,2025-05-31 17:47:55
+993,Pexleaf Digital,pexleaf.de,FinTech,DE,4,2026-02-14 15:49:48
+994,Arcworks Digital,arcworks.de,recruiting,CH,13,2026-03-18 12:52:32
+995,Junflow Group,junflow.io,Consulting,FR,11,2025-06-09 10:34:50
+996,Corbridge GmbH,corbridge.eu,Consulting,DE,33,2026-03-05 16:21:52
+997,Nexpeak Labs,nexpeak.io,fintech ,FR,7,2026-01-03 12:32:47
+998,Quavale Solutions,quavale.io,Recruitment,FR,24,2025-11-20 09:37:02
+999,Tenyard Systems,tenyard.com,Fintech,DE,23,2026-03-21 14:34:08
+1000,Zenfield Solutions,zenfield.com,SaaS,FR,49,2026-05-31 11:29:28

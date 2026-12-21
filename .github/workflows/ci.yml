@@ -1,0 +1,24 @@
+name: dbt build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      DBT_PROFILES_DIR: .
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Build all models and run all tests
+        run: dbt build
+      - name: Run the analyses
+        run: |
+          dbt compile --select "resource_type:analysis"
+          python scripts/run_analyses.py

@@ -1,0 +1,8 @@
+deal_stage,stage_label,stage_order,is_closed,is_won
+appointmentscheduled,Meeting booked,1,false,false
+qualifiedtobuy,Qualified,2,false,false
+presentationscheduled,Demo,3,false,false
+decisionmakerboughtin,Decision maker bought in,4,false,false
+contractsent,Contract sent,5,false,false
+closedwon,Closed won,6,true,true
+closedlost,Closed lost,6,true,false

@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: stg_hubspot__companies
+    description: One row per HubSpot company. Industry labels typed by sales reps are mapped to a canonical list.
+    columns:
+      - name: company_id
+        description: HubSpot company id.
+        data_tests: [unique, not_null]
+      - name: company_domain
+        description: Lower-cased website domain, used to match Stripe customers when the CRM id is missing.
+        data_tests: [unique, not_null]
+      - name: industry
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["SaaS", "Recruitment", "Fintech", "Professional Services", "E-commerce", "Other"]
+      - name: company_size_band
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["1-19", "20-119", "120+"]
+
+  - name: stg_hubspot__deals
+    description: One row per deal, deduplicated to the latest connector load.
+    columns:
+      - name: deal_id
+        data_tests: [unique, not_null]
+      - name: company_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_hubspot__companies')
+                field: company_id
+      - name: deal_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["won", "lost", "open"]
+      - name: closed_at
+        description: Null while the deal is open.
+        data_tests:
+          - not_null:
+              config:
+                where: "deal_status <> 'open'"
+
+  - name: stg_hubspot__deal_stage_history
+    description: One row per deal and stage the deal entered.
+    data_tests:
+      - unique_combination_of_columns:
+          arguments:
+            combination_of_columns: ["deal_id", "deal_stage"]
+    columns:
+      - name: deal_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_hubspot__deals')
+                field: deal_id

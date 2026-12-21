@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: stg_stripe__customers
+    description: One row per Stripe customer.
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+      - name: hubspot_company_id
+        description: CRM id from Stripe metadata. Missing for some customers created by hand; resolved by email domain downstream.
+
+  - name: stg_stripe__subscriptions
+    columns:
+      - name: subscription_id
+        data_tests: [unique, not_null]
+      - name: subscription_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["active", "canceled"]
+
+  - name: stg_stripe__invoice_line_items
+    description: One row per invoice line. Amounts converted from cents to euros, discounts netted out.
+    columns:
+      - name: invoice_line_item_id
+        data_tests: [unique, not_null]
+      - name: customer_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_stripe__customers')
+                field: customer_id
+      - name: currency
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["eur"]
+      - name: invoice_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["paid", "open", "void", "uncollectible"]
+      - name: billing_interval
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["month", "year"]
+              config:
+                where: "is_recurring"
+      - name: net_amount_eur
+        data_tests:
+          - expression_is_true:
+              arguments:
+                expression: "net_amount_eur >= 0"

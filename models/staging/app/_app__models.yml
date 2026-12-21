@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: stg_app__workspaces
+    columns:
+      - name: workspace_id
+        data_tests: [unique, not_null]
+  - name: stg_app__users
+    columns:
+      - name: user_id
+        data_tests: [unique, not_null]
+      - name: workspace_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_app__workspaces')
+                field: workspace_id
+  - name: stg_app__events
+    description: Product events from customer users only (internal support staff removed).
+    columns:
+      - name: event_id
+        data_tests: [unique, not_null]
+      - name: event_name
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["login", "dashboard_viewed", "query_run", "report_created", "export_csv", "user_invited", "alert_created"]
