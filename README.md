@@ -53,7 +53,7 @@ Early cohorts are small (4 to 14 customers), so their month-12 retention moves a
 
 ## Lineage
 
-Full model and column documentation: [`docs/index.html`](docs/index.html) (the dbt docs site as one static page; enable GitHub Pages on `/docs` to browse it online).
+Full model and column documentation: **[browse the dbt docs site](https://danydegheady08-lang.github.io/saas-analytics-dbt/)** (source in [`docs/index.html`](docs/index.html)).
 
 
 ```mermaid
